@@ -72,8 +72,21 @@ const companyIndexFile = settings.LEAD_DISCOVERY_COMPANY_INDEX_FILE
     ? path.join(path.resolve(settings.LEAD_DISCOVERY_DATA_DIR), 'company-index.json')
     : path.join(dataDir, 'lead-discovery', 'company-index.json');
 const companyIndex = new JsonCompanyIndex({ file: companyIndexFile });
+const searchCacheFile = settings.SERPAPI_CACHE_FILE
+  ? path.resolve(settings.SERPAPI_CACHE_FILE)
+  : settings.LEAD_DISCOVERY_DATA_DIR
+    ? path.join(path.resolve(settings.LEAD_DISCOVERY_DATA_DIR), 'search-cache.json')
+    : path.join(dataDir, 'lead-discovery', 'search-cache.json');
+const defaultSearchCacheTtlMs = settings.RECON_EVIDENCE_FIXTURE === '1' ? 0 : 24 * 60 * 60 * 1000;
+const searchCacheTtlMs = settings.SERPAPI_CACHE_TTL_MS === undefined || String(settings.SERPAPI_CACHE_TTL_MS).trim() === ''
+  ? defaultSearchCacheTtlMs
+  : Math.max(0, Number(settings.SERPAPI_CACHE_TTL_MS) || 0);
 const leadSearchProviders = demo ? [demo.searchProvider] : settings.SERPAPI_API_KEY
-  ? [new SerpApiSearchProvider({ apiKey: settings.SERPAPI_API_KEY })]
+  ? [new SerpApiSearchProvider({
+      apiKey: settings.SERPAPI_API_KEY,
+      cacheTtlMs: searchCacheTtlMs,
+      cacheFile: searchCacheFile
+    })]
   : [];
 const searchNotConfigured = initialCapability(false);
 const tradeDataProviderName = String(settings.TRADE_DATA_PROVIDER || '').trim().toLowerCase();

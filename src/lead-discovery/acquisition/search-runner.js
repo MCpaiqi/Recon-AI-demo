@@ -1,7 +1,7 @@
 import { createEvidence, isEvidenceDate, safeEvidenceUrl } from '../../evidence/evidence-record.js';
 import { isRunStop, waitForSignal } from '../../providers/operation-context.js';
 
-export async function runSearchQueries({ queries, providers, country, maxQueries = 12, resultsPerQuery = 10, evidenceOrigin, budget, phase = 'initial', trackSearchTransport = false }) {
+export async function runSearchQueries({ queries, providers, country, maxQueries = 12, resultsPerQuery = 10, evidenceOrigin, budget, phase = 'initial', trackSearchTransport = false, bypassCache = false }) {
   const discoveredAt = new Date().toISOString();
   const resultsByDocument = new Map();
   const warnings = [];
@@ -54,6 +54,7 @@ export async function runSearchQueries({ queries, providers, country, maxQueries
           language: query.language,
           stage: query.stage,
           limit: resultsPerQuery,
+          ...(bypassCache ? { bypassCache: true } : {}),
           ...budget?.context,
           ...(deferred ? { beforeSearchRequest() {
             const reason = budget?.tryConsume('search');
