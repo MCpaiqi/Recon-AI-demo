@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Recon AI · 外贸市场与客户开发</title>
     <meta name="description" content="面向外贸团队的潜客挖掘与市场调研工作台。" />
+    <meta name="theme-color" content="#0e7a70" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
@@ -12,13 +14,29 @@
       <aside class="sidebar" aria-label="主导航">
         <div class="brand-lockup">
           <div class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48" role="img">
-              <circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="2.2" opacity=".32"/>
-              <circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2" opacity=".62"/>
-              <path d="M24 5v6M24 37v6M5 24h6M37 24h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
-              <path d="M24 24 35 13" fill="none" stroke="#e5a955" stroke-width="2.8" stroke-linecap="round"/>
-              <circle cx="35" cy="13" r="3" fill="#e5a955" stroke="none"/>
-              <circle cx="24" cy="24" r="3.5" fill="currentColor" stroke="none"/>
+            <svg viewBox="0 0 64 64" role="img">
+              <defs>
+                <linearGradient id="brand-sweep" x1="32" y1="32" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f2ba68" stop-opacity="0.06"/>
+                  <stop offset="100%" stop-color="#f2ba68" stop-opacity="0.44"/>
+                </linearGradient>
+                <linearGradient id="brand-needle" x1="25" y1="39" x2="48" y2="16" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+                  <stop offset="48%" stop-color="#f4c579"/>
+                  <stop offset="100%" stop-color="#e09a45"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="32" cy="32" rx="22" ry="11.5" transform="rotate(-24 32 32)" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".18"/>
+              <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="2" opacity=".32"/>
+              <circle cx="32" cy="32" r="13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3.2 2.8" opacity=".58"/>
+              <path d="M32 32 L32 10 A22 22 0 0 1 54 32 Z" fill="url(#brand-sweep)" stroke="none"/>
+              <path d="M32 7.5v5.5M32 51v5.5M7.5 32h5.5M51 32h5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".76"/>
+              <path d="M46.5 17.5 L35.4 34.4 L29.6 28.6 Z" fill="url(#brand-needle)" stroke="none"/>
+              <path d="M21.5 42.5 L29.6 28.6 L35.4 34.4 Z" fill="currentColor" stroke="none" opacity=".42"/>
+              <circle cx="46.5" cy="17.5" r="5.5" fill="#f2ba68" stroke="none" opacity=".3"/>
+              <circle cx="46.5" cy="17.5" r="3" fill="#f7cf86" stroke="none"/>
+              <circle cx="32" cy="32" r="3.5" fill="currentColor" stroke="none"/>
+              <circle cx="32" cy="32" r="1.4" fill="#0c6d64" stroke="none"/>
             </svg>
           </div>
           <div>
