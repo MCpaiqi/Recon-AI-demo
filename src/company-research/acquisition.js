@@ -195,7 +195,7 @@ async function collect({ source, previousDossier, refresh, searchProviders, docu
     acquisitionIncomplete = true;
   }
   const search = await runSearchQueries({ queries, providers: searchProviders, country: scopeContext.country, resultsPerQuery: 3,
-    maxQueries: companyResearchBudgetDefaults.maxSearchCalls, evidenceOrigin, budget, phase: 'company_research' });
+    maxQueries: companyResearchBudgetDefaults.maxSearchCalls, evidenceOrigin, budget, phase: 'company_research', bypassCache: Boolean(refresh) });
   reasons.push(...search.warnings);
   successfulLookups += search.successfulCalls;
   if (search.queryExecutions.some(({ reason }) => reason === 'provider_not_configured')) {
