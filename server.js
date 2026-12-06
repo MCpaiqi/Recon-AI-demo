@@ -28,6 +28,8 @@ import { JsonMarketReportRepository } from './src/market-research/json-report-re
 import { marketBudgetFromEnv, researchMarket } from './src/market-research/service.js';
 import { createHackathonDemo } from './src/demo/hackathon-demo.js';
 import { handleOutreachRoute } from './src/http/outreach-routes.js';
+import { createZhihuOAuth } from './src/auth/zhihu-oauth.js';
+import { handleZhihuOAuthRoute } from './src/http/zhihu-oauth-routes.js';
 
 // The demo selects a fresh fixture-only workspace before dotenv or production config can load.
 const demo = process.argv.includes('--demo') ? await createHackathonDemo({ port: process.env.PORT }) : null;
@@ -43,6 +45,13 @@ const openAIBaseUrl = (settings.OPENAI_BASE_URL || settings.OPENAI_API_BASE || '
 const openAIModel = settings.OPENAI_MODEL || 'gpt-5.5';
 const reasoningEffort = settings.OPENAI_REASONING_EFFORT || 'xhigh';
 const allowTunFakeIp = /^(1|true|yes|on)$/i.test(settings.LEAD_DISCOVERY_ALLOW_TUN_FAKE_IP || '');
+const zhihuOAuth = demo ? null : createZhihuOAuth({
+  appId: settings.ZHIHU_OAUTH_APP_ID,
+  appKey: settings.ZHIHU_OAUTH_APP_KEY,
+  redirectUri: settings.ZHIHU_OAUTH_REDIRECT_URI,
+  accessSecret: settings.ZHIHU_ACCESS_SECRET,
+  cookieSecure: /^(1|true|yes|on)$/i.test(settings.COOKIE_SECURE || '')
+});
 const openAIProvider = new OpenAIJsonProvider({
   apiKey: settings.OPENAI_API_KEY,
   baseUrl: openAIBaseUrl,
@@ -552,6 +561,8 @@ async function serveStatic(req, res) {
 
 async function handleRequest(req, res) {
   if (req.method === 'OPTIONS') return json(res, 204, {}, {}, req);
+  const zhihuOAuthHandled = await handleZhihuOAuthRoute(req, res, { oauth: zhihuOAuth, sendJson: json });
+  if (zhihuOAuthHandled !== false) return zhihuOAuthHandled;
   if (req.method === 'GET' && req.url === '/api/auth/me') {
     return json(res, 200, { ok: true, user: publicUser(await currentUser(req)) });
   }
@@ -665,6 +676,7 @@ async function handleRequest(req, res) {
       companyIndex: true,
       countries: leadDiscoveryEngine.countryRegistry.list().map((country) => country.country)
     },
+    oauth: zhihuOAuth ? { provider: 'zhihu', ...zhihuOAuth.summary() } : null,
     now: new Date().toISOString()
   });
   if (req.method === 'POST' && req.url === '/api/keyword-plan') {

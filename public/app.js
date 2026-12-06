@@ -1053,18 +1053,85 @@ function renderProfile(user) {
   state.user = user;
   state.authKnown = true;
   const signedIn = Boolean(user);
-  const avatarText = signedIn ? initials(user.name) : '＋';
-  const [background, color] = avatarPalette[user?.avatarColor] || avatarPalette.peach;
+  const zhihuAuthorized = Boolean(state.zhihuOAuth?.authorized);
+  const zhihuName = state.zhihuOAuth?.profile?.name || '知乎已授权用户';
+  const displayName = signedIn ? user.name : zhihuAuthorized ? zhihuName : '登录 / 注册';
+  const displayRole = signedIn ? user.role : zhihuAuthorized ? '知乎账号已连接' : '创建自定义 Profile';
+  const avatarText = signedIn ? initials(user.name) : zhihuAuthorized ? '知' : '＋';
+  const [background, color] = signedIn ? (avatarPalette[user?.avatarColor] || avatarPalette.peach) : zhihuAuthorized ? ['#0066ff', '#ffffff'] : ['#243752', '#d8f86d'];
   $$('.js-profile-avatar').forEach((avatar) => {
     avatar.textContent = avatarText;
-    avatar.style.background = signedIn ? background : '#243752';
-    avatar.style.color = signedIn ? color : '#d8f86d';
+    avatar.style.background = background;
+    avatar.style.color = color;
   });
-  $('#sidebar-profile-name').textContent = signedIn ? user.name : '登录 / 注册';
-  $('#sidebar-profile-role').textContent = signedIn ? user.role : '创建自定义 Profile';
-  $('#sidebar-profile-more').textContent = signedIn ? '•••' : '↗';
-  $('#top-profile').title = signedIn ? `${user.name}的账户` : '登录或注册';
+  $('#sidebar-profile-name').textContent = displayName;
+  $('#sidebar-profile-role').textContent = displayRole;
+  $('#sidebar-profile-more').textContent = signedIn || zhihuAuthorized ? '•••' : '↗';
+  $('#top-profile').title = signedIn ? `${user.name}的账户` : zhihuAuthorized ? `${zhihuName}（知乎授权）` : '登录或注册';
   renderReviewFeedback(discovery.snapshot());
+}
+
+function renderZhihuOAuth(oauth) {
+  state.zhihuOAuth = oauth;
+  const section = $('#zhihu-oauth-section');
+  if (!section) return;
+  if (!oauth) {
+    section.classList.add('hidden');
+    return;
+  }
+  section.classList.remove('hidden');
+  const statusText = $('#zhihu-oauth-status-text');
+  const loginBtn = $('#zhihu-oauth-login');
+  const testBtn = $('#zhihu-oauth-test');
+  const logoutBtn = $('#zhihu-oauth-logout');
+  const resultsEl = $('#zhihu-oauth-results');
+
+  if (oauth.authorized) {
+    const label = oauth.profile?.name ? `已授权：${oauth.profile.name}` : '知乎账号已授权';
+    const stateNote = oauth.stateVerified === false ? '（回调未返回 state，仅适合临时联调）' : '';
+    statusText.textContent = label + stateNote;
+    loginBtn.classList.add('hidden');
+    logoutBtn.classList.remove('hidden');
+    testBtn.classList.toggle('hidden', !oauth.accessSecretConfigured);
+  } else {
+    if (oauth.error?.message) {
+      statusText.textContent = `授权未完成：${oauth.error.message}`;
+    } else if (!oauth.configured) {
+      statusText.textContent = '知乎 OAuth 尚未完成公网回调或密钥配置。';
+    } else {
+      statusText.textContent = `使用知乎开放平台账号授权（App ID ${oauth.appId}）`;
+    }
+    loginBtn.classList.remove('hidden');
+    loginBtn.setAttribute('aria-disabled', oauth.configured ? 'false' : 'true');
+    loginBtn.classList.toggle('is-disabled', !oauth.configured);
+    logoutBtn.classList.add('hidden');
+    testBtn.classList.add('hidden');
+    resultsEl.classList.add('hidden');
+    resultsEl.textContent = '';
+  }
+  renderProfile(state.user);
+}
+
+async function loadZhihuOAuth() {
+  try {
+    const result = await requestJSON('/api/oauth/status');
+    renderZhihuOAuth(result);
+    const params = new URLSearchParams(window.location.search);
+    const oauthFlag = params.get('oauth');
+    if (oauthFlag === 'success' || oauthFlag === 'error') {
+      params.delete('oauth');
+      const query = params.toString();
+      window.history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : '') + window.location.hash);
+      if (oauthFlag === 'success' && result.authorized) {
+        showToast(result.profile?.name ? `知乎账号「${result.profile.name}」授权成功` : '知乎账号授权成功');
+      } else if (oauthFlag === 'error') {
+        openProfileModal();
+        showToast(result.error?.message || '知乎授权未完成');
+      }
+    }
+  } catch {
+    renderZhihuOAuth(null);
+  }
 }
 
 function switchAuthView(view) {
@@ -1534,6 +1601,37 @@ function bindEvents() {
     closeProfileModal();
     showToast('已退出登录');
   });
+  $('#zhihu-oauth-login')?.addEventListener('click', (event) => {
+    if (event.currentTarget.getAttribute('aria-disabled') === 'true') {
+      event.preventDefault();
+      showToast('知乎 OAuth 尚未配置公网回调或凭证');
+    }
+  });
+  $('#zhihu-oauth-logout')?.addEventListener('click', async () => {
+    try { await postJSON('/api/oauth/logout', {}); } catch { /* Ignore if already expired. */ }
+    await loadZhihuOAuth();
+    showToast('已退出知乎授权');
+  });
+  $('#zhihu-oauth-test')?.addEventListener('click', async (event) => {
+    const button = event.currentTarget;
+    const resultsEl = $('#zhihu-oauth-results');
+    button.disabled = true;
+    try {
+      const response = await postJSON('/api/oauth/run-all', {});
+      resultsEl.textContent = '';
+      for (const item of response.results || []) {
+        const row = document.createElement('div');
+        row.className = 'zhihu-oauth-row';
+        row.textContent = `${item.name}：${item.status === 'success' ? '已获取数据' : item.status === 'empty' ? '空数据' : item.message || '失败'}`;
+        resultsEl.append(row);
+      }
+      resultsEl.classList.remove('hidden');
+    } catch (error) {
+      showToast(error.message);
+    } finally {
+      button.disabled = false;
+    }
+  });
 }
 
 renderProspectTable();
@@ -1541,6 +1639,7 @@ $('[data-discovery-workflow]').append(createWorkflowSteps('discovery'));
 bindEvents();
 applyLocation();
 loadCurrentUser();
+loadZhihuOAuth();
 refreshCapabilities();
 if (!h2) restoreDiscovery();
 batches.restore();

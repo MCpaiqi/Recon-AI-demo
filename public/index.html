@@ -288,6 +288,21 @@
           <form id="profile-form" class="account-form"><label>显示名称<input name="name" minlength="2" maxlength="40" required /></label><label>职位 / 身份<input name="role" maxlength="50" placeholder="例如：外贸负责人" /></label><fieldset class="color-field"><legend>头像颜色</legend><div class="avatar-swatches"><label title="暖橙"><input type="radio" name="avatarColor" value="peach" /><span class="swatch peach"></span></label><label title="青柠"><input type="radio" name="avatarColor" value="lime" /><span class="swatch lime"></span></label><label title="湖蓝"><input type="radio" name="avatarColor" value="cyan" /><span class="swatch cyan"></span></label><label title="淡紫"><input type="radio" name="avatarColor" value="violet" /><span class="swatch violet"></span></label><label title="珊瑚"><input type="radio" name="avatarColor" value="rose" /><span class="swatch rose"></span></label></div></fieldset><button class="submit-button" type="submit">保存修改</button></form>
           <button class="logout-button" id="logout-button" type="button">退出登录</button>
         </div>
+        <div id="zhihu-oauth-section" class="zhihu-oauth-box hidden">
+          <div class="zhihu-oauth-head">
+            <span class="zhihu-badge">知</span>
+            <div>
+              <strong>知乎账号登录</strong>
+              <p id="zhihu-oauth-status-text" class="zhihu-oauth-note">正在读取授权状态…</p>
+            </div>
+          </div>
+          <div id="zhihu-oauth-actions" class="zhihu-oauth-actions">
+            <a id="zhihu-oauth-login" class="zhihu-oauth-btn" href="/api/oauth/start">使用知乎账号登录</a>
+            <button id="zhihu-oauth-test" class="soft-button hidden" type="button">验证知乎接口</button>
+            <button id="zhihu-oauth-logout" class="logout-button hidden" type="button">退出知乎授权</button>
+          </div>
+          <div id="zhihu-oauth-results" class="zhihu-oauth-results hidden"></div>
+        </div>
       </section>
     </div>
     <div id="toast" class="toast" role="status"></div>
