@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v1",
+  "previousReportId": null,
+  "inputHash": "518108c267a0e74e7cd43e7bd39775a79f1dc34892afe96c033c53505304c1dd",
+  "input": {
+    "product": "office furniture",
+    "country": {
+      "raw": "US",
+      "code": "US",
+      "name": "United States"
+    },
+    "horizon": "当前公开资料"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2026-12-03T13:00:17.018Z",
+  "collectionState": null,
+  "resultStatus": "complete",
+  "reasons": [
+    {
+      "code": "MARKET_MODEL_DISABLED_BY_BUDGET"
+    }
+  ],
+  "modelMode": "local",
+  "summary": {
+    "text": "本次取得了可归属至独立来源的相关公开正文。 来源原文 “In 2024, United States imports of office furniture totaled USD 2.4 million.” 来源原文 “In 2024, USA imports of office furniture totaled USD 3.6 million.”",
+    "factIds": [
+      "fact_ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+      "fact_ev_43b1de04-ba50-4673-9683-d71c3c676758"
+    ],
+    "evidenceIds": [
+      "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+      "ev_43b1de04-ba50-4673-9683-d71c3c676758"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact_ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+      "field": "import_value",
+      "value": 2.4,
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+          "quote": "In 2024, United States imports of office furniture totaled USD 2.4 million."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      },
+      "numeric": {
+        "measure": "import_value",
+        "rawValue": "2.4",
+        "scale": 1000000,
+        "unit": "currency",
+        "currency": "USD",
+        "geography": "United States",
+        "productOrHs": "office furniture",
+        "period": "2024",
+        "valueKind": "observed",
+        "coverage": "reported_aggregate",
+        "basis": "source_reported"
+      }
+    },
+    {
+      "id": "fact_ev_43b1de04-ba50-4673-9683-d71c3c676758",
+      "field": "import_value",
+      "value": 3.6,
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_43b1de04-ba50-4673-9683-d71c3c676758"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_43b1de04-ba50-4673-9683-d71c3c676758",
+          "quote": "In 2024, USA imports of office furniture totaled USD 3.6 million."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      },
+      "numeric": {
+        "measure": "import_value",
+        "rawValue": "3.6",
+        "scale": 1000000,
+        "unit": "currency",
+        "currency": "USD",
+        "geography": "USA",
+        "productOrHs": "office furniture",
+        "period": "2024",
+        "valueKind": "observed",
+        "coverage": "reported_aggregate",
+        "basis": "source_reported"
+      }
+    }
+  ],
+  "analysis": [
+    {
+      "id": "analysis_source_scope",
+      "kind": "source_scope",
+      "text": "这些观察应按来源披露的国家、产品、统计期和样本范围解读。",
+      "status": "inferred",
+      "factIds": [
+        "fact_ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+        "fact_ev_43b1de04-ba50-4673-9683-d71c3c676758"
+      ],
+      "evidenceIds": [
+        "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+        "ev_43b1de04-ba50-4673-9683-d71c3c676758"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "nextSteps": [],
+  "evidenceRecords": [
+    {
+      "id": "ev_9f94fb86-fcd9-45ab-8a3a-caf104723737",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.991Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_e6c63c4e-5786-437e-913f-59a0f11e6d58",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.994Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_c0ca03c7-fe2f-4283-84ad-d7f48f195b16",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.995Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_b206dc1f-d821-462f-9c2d-6225760252e7",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.997Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_cf3b05ca-a6a6-4cc1-b27a-a3ccbc808921",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.999Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_247f4584-33c0-466a-af84-3046ad275d42",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:17.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_b4e5de06-471a-47f9-979d-75e7a2a6e0f6",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.991Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_053e8670-d83b-4bfd-8d63-7f5701a9403d",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.994Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_8ebdbf65-baef-4abb-9c0c-2f4744683c84",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.995Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_cc1eca7d-5d73-4c04-920c-0e8b0de1d4ec",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.997Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_92af74cb-7f25-4b8a-aa1b-08043bb9697c",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:16.999Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_e8d5cad5-e632-47d5-b0bf-add159ea2c54",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:00:17.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0cfc74f5-6c57-4ffb-9da4-d0da9c9cd339",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "Publisher: Review Statistics Bureau",
+      "retrievedAt": "2026-12-03T13:00:17.009Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "In 2024, United States imports of office furniture totaled USD 2.4 million.",
+      "retrievedAt": "2026-12-03T13:00:17.009Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_09efede5-9f61-465c-9a45-63c13e8be91a",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "public_page",
+      "title": "Review Channel Association",
+      "excerpt": "Publisher: Review Channel Association",
+      "retrievedAt": "2026-12-03T13:00:17.014Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_43b1de04-ba50-4673-9683-d71c3c676758",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "public_page",
+      "title": "Review Channel Association",
+      "excerpt": "In 2024, USA imports of office furniture totaled USD 3.6 million.",
+      "retrievedAt": "2026-12-03T13:00:17.014Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://market-statistics.invalid/pages/source-a",
+      "finalUrl": "https://market-statistics.invalid/pages/source-a",
+      "status": "succeeded",
+      "reason": null,
+      "retrievedAt": "2026-12-03T13:00:17.009Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_0cfc74f5-6c57-4ffb-9da4-d0da9c9cd339",
+        "ev_0d3e2926-9a94-44fd-a47c-9dc91557da21"
+      ],
+      "publisher": "Review Statistics Bureau",
+      "originalSource": "Review Statistics Bureau",
+      "attributionEvidenceIds": [
+        "ev_0cfc74f5-6c57-4ffb-9da4-d0da9c9cd339"
+      ],
+      "isReproduction": false,
+      "bodyHash": "e2b5ff8c79aec414094d840096450976a0518191942e8b37724e3235bcbb62b5",
+      "truncated": false
+    },
+    {
+      "id": "doc_2",
+      "url": "https://market-channels.invalid/pages/source-b",
+      "finalUrl": "https://market-channels.invalid/pages/source-b",
+      "status": "succeeded",
+      "reason": null,
+      "retrievedAt": "2026-12-03T13:00:17.014Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_09efede5-9f61-465c-9a45-63c13e8be91a",
+        "ev_43b1de04-ba50-4673-9683-d71c3c676758"
+      ],
+      "publisher": "Review Channel Association",
+      "originalSource": "Review Channel Association",
+      "attributionEvidenceIds": [
+        "ev_09efede5-9f61-465c-9a45-63c13e8be91a"
+      ],
+      "isReproduction": false,
+      "bodyHash": "33d18d8394b60797ad86e92bc450648fc0a88534c170a0a4899eec261e4ea5cf",
+      "truncated": false
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "office furniture United States imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "office furniture United States industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "office furniture United States wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "office furniture US trade statistics",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "office furniture US trade association",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "office furniture US retail market survey",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.980Z",
+      "completedAt": "2026-12-03T13:00:16.991Z",
+      "durationMs": 11,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.991Z",
+      "completedAt": "2026-12-03T13:00:16.994Z",
+      "durationMs": 3,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.994Z",
+      "completedAt": "2026-12-03T13:00:16.995Z",
+      "durationMs": 1,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.995Z",
+      "completedAt": "2026-12-03T13:00:16.997Z",
+      "durationMs": 2,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.997Z",
+      "completedAt": "2026-12-03T13:00:16.999Z",
+      "durationMs": 2,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:00:16.999Z",
+      "completedAt": "2026-12-03T13:00:17.000Z",
+      "durationMs": 1,
+      "transportStarted": true
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture United States industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.991Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_9f94fb86-fcd9-45ab-8a3a-caf104723737"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture United States imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.994Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_e6c63c4e-5786-437e-913f-59a0f11e6d58"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture United States wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.995Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_c0ca03c7-fe2f-4283-84ad-d7f48f195b16"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture US trade association",
+      "queryId": "market:5",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.997Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_b206dc1f-d821-462f-9c2d-6225760252e7"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture US trade statistics",
+      "queryId": "market:4",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.999Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_cf3b05ca-a6a6-4cc1-b27a-a3ccbc808921"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture US retail market survey",
+      "queryId": "market:6",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:17.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_247f4584-33c0-466a-af84-3046ad275d42"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture United States industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.991Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_b4e5de06-471a-47f9-979d-75e7a2a6e0f6"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture United States imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.994Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_053e8670-d83b-4bfd-8d63-7f5701a9403d"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture United States wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.995Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_8ebdbf65-baef-4abb-9c0c-2f4744683c84"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture US trade association",
+      "queryId": "market:5",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.997Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_cc1eca7d-5d73-4c04-920c-0e8b0de1d4ec"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture US trade statistics",
+      "queryId": "market:4",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:16.999Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_92af74cb-7f25-4b8a-aa1b-08043bb9697c"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture US retail market survey",
+      "queryId": "market:6",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:00:16.980Z",
+      "retrievedAt": "2026-12-03T13:00:17.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_e8d5cad5-e632-47d5-b0bf-add159ea2c54"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "market-statistics.invalid",
+      "url": "https://market-statistics.invalid/pages/source-a",
+      "attempt": 1,
+      "startedAt": "2026-12-03T13:00:17.004Z",
+      "transportStarted": true,
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2026-12-03T13:00:17.009Z",
+      "durationMs": 5
+    },
+    {
+      "host": "market-channels.invalid",
+      "url": "https://market-channels.invalid/pages/source-b",
+      "attempt": 2,
+      "startedAt": "2026-12-03T13:00:17.005Z",
+      "transportStarted": true,
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2026-12-03T13:00:17.014Z",
+      "durationMs": 9
+    }
+  ],
+  "modelExecutions": [],
+  "coverage": {
+    "targetCountry": "US",
+    "targetProduct": "office furniture",
+    "horizon": "当前公开资料",
+    "applicability": {
+      "country": [
+        "target"
+      ],
+      "product": [
+        "target"
+      ],
+      "time": "source_periods_only",
+      "sourcePeriods": [
+        "2024"
+      ],
+      "forecastObserved": false
+    },
+    "usableObservations": 2,
+    "independentSourceGroups": [
+      {
+        "documentIds": [
+          "doc_1"
+        ],
+        "originKeys": [
+          "review statistics bureau"
+        ],
+        "qualifies": true
+      },
+      {
+        "documentIds": [
+          "doc_2"
+        ],
+        "originKeys": [
+          "review channel association"
+        ],
+        "qualifies": true
+      }
+    ],
+    "independentBodySources": 2,
+    "plannedDocuments": 2,
+    "unselectedDocuments": 0,
+    "materialGaps": []
+  },
+  "budgetUsage": {
+    "search": 6,
+    "page": 2,
+    "modelRequests": 0,
+    "activeDurationMs": 39,
+    "startedAt": "2026-12-03T13:00:16.979Z",
+    "deadlineAt": "2026-12-03T13:03:16.979Z",
+    "limits": {
+      "maxSearchCalls": 6,
+      "maxPageRequests": 12,
+      "activeTimeoutMs": 180000,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "maxModelRequests": 0
+    },
+    "cost": null,
+    "reasons": [],
+    "wallDurationMs": 40
+  },
+  "id": "da1d594e-afed-4eff-bc30-7f79a7643d29",
+  "version": 1
+}

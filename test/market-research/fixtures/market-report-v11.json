@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v11",
+  "previousReportId": null,
+  "inputHash": "1597ce5058cbcfe6434f607a70a810927a4027bbe401d808bcb666801a524b84",
+  "input": {
+    "product": "不锈钢厨房水槽",
+    "country": {
+      "raw": "VN",
+      "code": "VN",
+      "name": "Vietnam"
+    },
+    "horizon": "未来 90 天"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2025-06-17T12:00:00.000Z",
+  "collectionState": null,
+  "resultStatus": "partial",
+  "reasons": [
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED"
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE"
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED"
+    }
+  ],
+  "modelMode": "openai",
+  "summary": {
+    "text": "已取得有限市场资料，仍有待核查的来源或口径。 来源原文 “Tại Việt Nam, các nhà phân phối cung cấp chậu rửa chén inox qua các đại lý địa phương.”",
+    "factIds": [
+      "fact_ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+    ],
+    "evidenceIds": [
+      "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact_ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d",
+      "field": "source_observation",
+      "value": "Tại Việt Nam, các nhà phân phối cung cấp chậu rửa chén inox qua các đại lý địa phương.",
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d",
+          "quote": "Tại Việt Nam, các nhà phân phối cung cấp chậu rửa chén inox qua các đại lý địa phương."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      }
+    }
+  ],
+  "analysis": [],
+  "uncertainties": [
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED",
+      "evidenceIds": [
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+      ]
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE",
+      "evidenceIds": []
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED",
+      "evidenceIds": [
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+      ]
+    }
+  ],
+  "nextSteps": [
+    {
+      "text": "寻找另一家独立发布机构的完整正文，核对其是否引用同一原始报告。",
+      "reasonCodes": [
+        "MARKET_INDEPENDENT_SOURCES_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+      ]
+    },
+    {
+      "text": "检查未完成的搜索条件或供应商状态，恢复后显式刷新报告。",
+      "reasonCodes": [
+        "MARKET_QUERY_INCOMPLETE"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "text": "查找明确披露统计期、统计范围及适用单位和币种的原始资料。",
+      "reasonCodes": [
+        "MARKET_NUMERIC_SCOPE_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d"
+      ]
+    }
+  ],
+  "evidenceRecords": [
+    {
+      "id": "ev_9515fe5c-11d3-4422-81ac-4f8f3a204a89",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_632d9342-f663-40d4-b5d2-9c49afcb079d",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Publisher: Fixture desk 1",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Tại Việt Nam, các nhà phân phối cung cấp chậu rửa chén inox qua các đại lý địa phương.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_c9037eb4-8899-4812-966f-19112e34fc88",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Thông tin từ hiệp hội.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_7d121edf-c0c2-4240-a0a8-106e58554832",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Chậu rửa bát inox lắp âm",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://one.example/fixture/0",
+      "finalUrl": "https://one.example/fixture/0",
+      "status": "succeeded",
+      "selection": {
+        "rank": 1,
+        "score": 3,
+        "reasons": [
+          "new_host"
+        ],
+        "selected": true
+      },
+      "reason": null,
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_632d9342-f663-40d4-b5d2-9c49afcb079d",
+        "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d",
+        "ev_c9037eb4-8899-4812-966f-19112e34fc88"
+      ],
+      "publisher": "Fixture desk 1",
+      "originalSource": "Fixture desk 1",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_632d9342-f663-40d4-b5d2-9c49afcb079d"
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_632d9342-f663-40d4-b5d2-9c49afcb079d",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        },
+        {
+          "evidenceId": "ev_a1978aa3-2bcf-4913-ad7f-7aa94b50741d",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        },
+        {
+          "evidenceId": "ev_c9037eb4-8899-4812-966f-19112e34fc88",
+          "block": 3,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "8c7074f4ef89534ccfccd61bf3593787d4f2ef879292fbf619754999ffa7c292",
+      "truncated": false,
+      "catalogEntries": [
+        {
+          "evidenceId": "ev_7d121edf-c0c2-4240-a0a8-106e58554832",
+          "context": "list_item",
+          "productUrl": null,
+          "marketApplicability": "unknown"
+        }
+      ]
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam thống kê nhập khẩu",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam báo cáo ngành hiệp hội",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam kênh phân phối bán buôn",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 1,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T12:29:19.658Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_9515fe5c-11d3-4422-81ac-4f8f3a204a89"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "one.example",
+      "url": "https://one.example/fixture/0",
+      "attempt": 1,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0
+    }
+  ],
+  "modelExecutions": [
+    {
+      "attemptId": "model_1",
+      "protocol": "responses",
+      "status": "succeeded",
+      "reason": null,
+      "httpStatus": 200,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0
+    }
+  ],
+  "coverage": {
+    "targetCountry": "VN",
+    "targetProduct": "不锈钢厨房水槽",
+    "horizon": "未来 90 天",
+    "applicability": {
+      "country": [
+        "target"
+      ],
+      "product": [
+        "target"
+      ],
+      "time": "source_periods_only",
+      "sourcePeriods": [],
+      "forecastObserved": false
+    },
+    "usableObservations": 1,
+    "independentSourceGroups": [
+      {
+        "documentIds": [
+          "doc_1"
+        ],
+        "originKeys": [
+          "fixture desk 1"
+        ],
+        "qualifies": true
+      }
+    ],
+    "independentBodySources": 1,
+    "plannedDocuments": 1,
+    "unselectedDocuments": 0,
+    "materialGaps": [
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:5",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:1",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:3",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:4",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:6",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      }
+    ]
+  },
+  "budgetUsage": {
+    "limits": {
+      "maxSearchCalls": 1,
+      "maxPageRequests": 12,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "activeTimeoutMs": 180000
+    },
+    "startedAt": "2025-06-17T12:00:00.000Z",
+    "deadlineAt": "2025-06-17T12:03:00.000Z",
+    "reasons": [
+      "search_budget_exhausted"
+    ],
+    "search": 1,
+    "page": 1,
+    "modelRequests": 1,
+    "activeDurationMs": 10,
+    "wallDurationMs": 10,
+    "cost": null
+  },
+  "id": "a1467630-37a0-4f3a-beb6-63421fe62211",
+  "version": 1
+}

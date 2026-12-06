@@ -1,0 +1,32 @@
+{
+  "country": "VN",
+  "name": "Vietnam",
+  "countryAliases": ["Việt Nam"],
+  "primaryLanguage": "vi",
+  "languages": ["vi", "en"],
+  "currency": "VND",
+  "hsDigits": 8,
+  "searchDomainSuffix": ".vn",
+  "cities": ["Ho Chi Minh City", "Hanoi", "Da Nang", "Hai Phong", "Can Tho"],
+  "companySuffixes": ["Công ty TNHH", "Công ty Cổ phần", "JSC", "Co., Ltd"],
+  "buyerRoles": {
+    "importer": { "vi": "nhà nhập khẩu", "en": "importer" },
+    "distributor": { "vi": "nhà phân phối", "en": "distributor" },
+    "agent": { "vi": "đại lý", "en": "agent" },
+    "wholesaler": { "vi": "nhà bán buôn", "en": "wholesaler" },
+    "trading_company": { "vi": "công ty thương mại", "en": "trading company" },
+    "manufacturer": { "vi": "nhà sản xuất", "en": "manufacturer" }
+  },
+  "adjacentBuyerRoles": {
+    "supplier": { "vi": "nhà cung cấp thiết bị", "en": "supplier" },
+    "system_integrator": { "vi": "công ty tích hợp hệ thống", "en": "system integrator" },
+    "contractor": { "vi": "nhà thầu cơ điện", "en": "M&E contractor" },
+    "automation_company": { "vi": "công ty tự động hóa", "en": "automation company" }
+  },
+  "hsDataset": {
+    "file": "hs-seed.json",
+    "type": "seed_reference",
+    "complete": false,
+    "authoritative": false
+  }
+}

@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v13",
+  "previousReportId": null,
+  "inputHash": "fc2588612441b52ad8545549563512d414f4d5b5d071338c474bc8a909a339a2",
+  "input": {
+    "product": "不锈钢厨房水槽",
+    "country": {
+      "raw": "SA",
+      "code": "SA",
+      "name": "Saudi Arabia"
+    },
+    "horizon": "当前公开资料"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2025-06-17T12:00:00.000Z",
+  "collectionState": null,
+  "resultStatus": "complete",
+  "reasons": [
+    {
+      "code": "MARKET_MODEL_NOT_CONFIGURED"
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED"
+    }
+  ],
+  "modelMode": "local",
+  "summary": {
+    "text": "本次取得了可归属至独立来源的相关公开正文。 来源原文 “Hinox supplies stainless steel kitchen sinks in Saudi Arabia.” 来源原文 “Hinox sells stainless steel kitchen sinks in Saudi Arabia through local distributors.”",
+    "factIds": [
+      "fact_ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+      "fact_ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+    ],
+    "evidenceIds": [
+      "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+      "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact_ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+      "field": "source_observation",
+      "value": "Hinox supplies stainless steel kitchen sinks in Saudi Arabia.",
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+          "quote": "Hinox supplies stainless steel kitchen sinks in Saudi Arabia."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      }
+    },
+    {
+      "id": "fact_ev_d76203a1-23ac-447e-8a13-1998fb8e59bf",
+      "field": "source_observation",
+      "value": "Hinox sells stainless steel kitchen sinks in Saudi Arabia through local distributors.",
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf",
+          "quote": "Hinox sells stainless steel kitchen sinks in Saudi Arabia through local distributors."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      }
+    }
+  ],
+  "analysis": [
+    {
+      "id": "analysis_source_scope",
+      "kind": "source_scope",
+      "text": "这些观察应按来源披露的国家、产品、统计期和样本范围解读。",
+      "status": "inferred",
+      "factIds": [
+        "fact_ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+        "fact_ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ],
+      "evidenceIds": [
+        "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+        "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED",
+      "evidenceIds": [
+        "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+        "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ]
+    }
+  ],
+  "nextSteps": [
+    {
+      "text": "查找明确披露统计期、统计范围及适用单位和币种的原始资料。",
+      "reasonCodes": [
+        "MARKET_NUMERIC_SCOPE_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+        "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ]
+    }
+  ],
+  "evidenceRecords": [
+    {
+      "id": "ev_3a4fd370-e1ff-4ae4-a128-5a962412c255",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_2f59a0fe-c4f0-4235-8e01-ce63e9d4accf",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_24637e36-d378-483a-9c85-b4eb38cd5b8d",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0d1b5376-91a3-400e-b081-0c74b64602d8",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_3a7423b3-c79e-40ee-8e5c-1483e4243a39",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0ddd84af-c334-450f-9406-712d47d3312f",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_afe87bb2-bbc0-4069-95d6-31a34a8a5f32",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_1f78fd7c-52c7-4d36-bbf2-389287dc5700",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_ecaf2f1a-71a6-4da0-bdaf-948c36772f9b",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_bc543aa5-0c8e-41e0-b9c8-5d99b9c0509b",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_f0a11119-cf0c-4f53-9e66-e2f2f99abc19",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_ba04bb29-8c0f-4378-beaa-6761750ee729",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_5bb41643-2caa-43cd-838a-f43d5cb29b74",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Publisher: First Trade Journal",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Hinox supplies stainless steel kitchen sinks in Saudi Arabia.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0e7d7a6b-2c58-4509-ad8b-271d5c3ac212",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Publisher: Second Industry Notes",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Hinox sells stainless steel kitchen sinks in Saudi Arabia through local distributors.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://one.example/fixture/0",
+      "finalUrl": "https://one.example/fixture/0",
+      "status": "succeeded",
+      "selection": {
+        "rank": 1,
+        "score": 3,
+        "reasons": [
+          "new_host"
+        ],
+        "selected": true
+      },
+      "reason": null,
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_5bb41643-2caa-43cd-838a-f43d5cb29b74",
+        "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59"
+      ],
+      "publisher": "First Trade Journal",
+      "originalSource": "First Trade Journal",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_5bb41643-2caa-43cd-838a-f43d5cb29b74"
+      ],
+      "evidenceAttribution": [
+        {
+          "evidenceId": "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+          "subject": "First Trade Journal",
+          "originalSource": "First Trade Journal",
+          "originalSourceUrl": null,
+          "kind": "first_party"
+        }
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_5bb41643-2caa-43cd-838a-f43d5cb29b74",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true,
+          "table": false
+        },
+        {
+          "evidenceId": "ev_396b23d8-c0d5-42d2-bb15-63030eeaff59",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true,
+          "table": false
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "b1648bf3e1dffb9c81241a202beccadefd8e17d63692c44029f3ae1faab559cb",
+      "truncated": false
+    },
+    {
+      "id": "doc_2",
+      "url": "https://source-1.example/fixture/1",
+      "finalUrl": "https://source-1.example/fixture/1",
+      "status": "succeeded",
+      "selection": {
+        "rank": 2,
+        "score": 3,
+        "reasons": [
+          "new_host"
+        ],
+        "selected": true
+      },
+      "reason": null,
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_0e7d7a6b-2c58-4509-ad8b-271d5c3ac212",
+        "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf"
+      ],
+      "publisher": "Second Industry Notes",
+      "originalSource": "Second Industry Notes",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_0e7d7a6b-2c58-4509-ad8b-271d5c3ac212"
+      ],
+      "evidenceAttribution": [
+        {
+          "evidenceId": "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf",
+          "subject": "Second Industry Notes",
+          "originalSource": "Second Industry Notes",
+          "originalSourceUrl": null,
+          "kind": "first_party"
+        }
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_0e7d7a6b-2c58-4509-ad8b-271d5c3ac212",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true,
+          "table": false
+        },
+        {
+          "evidenceId": "ev_d76203a1-23ac-447e-8a13-1998fb8e59bf",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true,
+          "table": false
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "bb9721500e83f96e01331fff0c18a2c54c2a65a410cfaa62c707902c92d91253",
+      "truncated": false
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "stainless steel kitchen sink Saudi Arabia imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "stainless steel kitchen sink Saudi Arabia industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "stainless steel kitchen sink Saudi Arabia wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "ar",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية إحصاءات الواردات",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "ar",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية تقرير القطاع جمعية تجارية",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "ar",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية قنوات التوزيع تجارة الجملة",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_3a4fd370-e1ff-4ae4-a128-5a962412c255"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية تقرير القطاع جمعية تجارية",
+      "queryId": "market:5",
+      "language": "ar",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_2f59a0fe-c4f0-4235-8e01-ce63e9d4accf"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_24637e36-d378-483a-9c85-b4eb38cd5b8d"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_0d1b5376-91a3-400e-b081-0c74b64602d8"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية إحصاءات الواردات",
+      "queryId": "market:4",
+      "language": "ar",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_3a7423b3-c79e-40ee-8e5c-1483e4243a39"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية قنوات التوزيع تجارة الجملة",
+      "queryId": "market:6",
+      "language": "ar",
+      "stage": "channels",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_0ddd84af-c334-450f-9406-712d47d3312f"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_afe87bb2-bbc0-4069-95d6-31a34a8a5f32"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية تقرير القطاع جمعية تجارية",
+      "queryId": "market:5",
+      "language": "ar",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_1f78fd7c-52c7-4d36-bbf2-389287dc5700"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_ecaf2f1a-71a6-4da0-bdaf-948c36772f9b"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Saudi Arabia wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_bc543aa5-0c8e-41e0-b9c8-5d99b9c0509b"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية إحصاءات الواردات",
+      "queryId": "market:4",
+      "language": "ar",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_f0a11119-cf0c-4f53-9e66-e2f2f99abc19"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://source-1.example/fixture/1",
+      "provider": "fixture",
+      "query": "حوض مطبخ من الفولاذ المقاوم للصدأ المملكة العربية السعودية قنوات التوزيع تجارة الجملة",
+      "queryId": "market:6",
+      "language": "ar",
+      "stage": "channels",
+      "discoveredAt": "2026-12-05T14:04:34.353Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_ba04bb29-8c0f-4378-beaa-6761750ee729"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "one.example",
+      "url": "https://one.example/fixture/0",
+      "attempt": 1,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0
+    },
+    {
+      "host": "source-1.example",
+      "url": "https://source-1.example/fixture/1",
+      "attempt": 2,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0
+    }
+  ],
+  "modelExecutions": [],
+  "coverage": {
+    "targetCountry": "SA",
+    "targetProduct": "不锈钢厨房水槽",
+    "horizon": "当前公开资料",
+    "applicability": {
+      "country": [
+        "target"
+      ],
+      "product": [
+        "target"
+      ],
+      "time": "source_periods_only",
+      "sourcePeriods": [],
+      "forecastObserved": false
+    },
+    "usableObservations": 2,
+    "independentSourceGroups": [
+      {
+        "documentIds": [
+          "doc_1"
+        ],
+        "originKeys": [
+          "first trade journal"
+        ],
+        "qualifies": true
+      },
+      {
+        "documentIds": [
+          "doc_2"
+        ],
+        "originKeys": [
+          "second industry notes"
+        ],
+        "qualifies": true
+      }
+    ],
+    "independentBodySources": 2,
+    "plannedDocuments": 2,
+    "unselectedDocuments": 0,
+    "materialGaps": []
+  },
+  "budgetUsage": {
+    "limits": {
+      "maxSearchCalls": 6,
+      "maxPageRequests": 12,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "activeTimeoutMs": 180000
+    },
+    "startedAt": "2025-06-17T12:00:00.000Z",
+    "deadlineAt": "2025-06-17T12:03:00.000Z",
+    "reasons": [],
+    "search": 6,
+    "page": 2,
+    "modelRequests": 0,
+    "activeDurationMs": 0,
+    "wallDurationMs": 0,
+    "cost": null
+  },
+  "id": "e0087672-cb38-4a05-8bed-8627b6b8b67c",
+  "version": 1
+}

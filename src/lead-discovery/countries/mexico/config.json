@@ -1,0 +1,19 @@
+{
+  "country": "MX",
+  "name": "Mexico",
+  "countryAliases": ["México", "Estados Unidos Mexicanos"],
+  "primaryLanguage": "es",
+  "languages": ["es", "en"],
+  "currency": "MXN",
+  "hsDigits": 10,
+  "cities": ["Mexico City", "Monterrey", "Guadalajara", "Puebla", "Tijuana"],
+  "companySuffixes": ["S.A. de C.V.", "S. de R.L.", "S.A."],
+  "buyerRoles": {
+    "importer": { "es": "importador", "en": "importer" },
+    "distributor": { "es": "distribuidor", "en": "distributor" },
+    "wholesaler": { "es": "mayorista", "en": "wholesaler" },
+    "trading_company": { "es": "empresa comercializadora", "en": "trading company" },
+    "manufacturer": { "es": "fabricante", "en": "manufacturer" }
+  },
+  "hsMappings": []
+}

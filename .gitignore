@@ -1,0 +1,8 @@
+data/users.json
+data/lead-discovery/
+data/company-research/
+data/market-research/
+node_modules/
+.env
+revor-ai-static-mirror/site/
+docx/

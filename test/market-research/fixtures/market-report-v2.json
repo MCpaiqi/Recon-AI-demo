@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v2",
+  "previousReportId": null,
+  "inputHash": "364e71b58510dab5591f18489e752eb29ed11d37623eb5cd492d1bce520a95cf",
+  "input": {
+    "product": "office furniture",
+    "country": {
+      "raw": "SA",
+      "code": "SA",
+      "name": "Saudi Arabia"
+    },
+    "horizon": "当前公开资料"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2026-12-03T13:36:59.777Z",
+  "collectionState": null,
+  "resultStatus": "partial",
+  "reasons": [
+    {
+      "code": "MARKET_MODEL_DISABLED_BY_BUDGET"
+    },
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED"
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED"
+    }
+  ],
+  "modelMode": "local",
+  "summary": {
+    "text": "已取得有限市场资料，仍有待核查的来源或口径。 来源原文 “In Saudi Arabia, office furniture is listed by equipment wholesalers.”",
+    "factIds": [
+      "fact_ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+    ],
+    "evidenceIds": [
+      "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact_ev_ecd09baf-7b00-409e-a600-d8f74d0d9861",
+      "field": "source_observation",
+      "value": "In Saudi Arabia, office furniture is listed by equipment wholesalers.",
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861",
+          "quote": "In Saudi Arabia, office furniture is listed by equipment wholesalers."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      }
+    }
+  ],
+  "analysis": [
+    {
+      "id": "analysis_source_scope",
+      "kind": "source_scope",
+      "text": "这些观察应按来源披露的国家、产品、统计期和样本范围解读。",
+      "status": "inferred",
+      "factIds": [
+        "fact_ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ],
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED",
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ]
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED",
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ]
+    }
+  ],
+  "nextSteps": [
+    {
+      "text": "寻找另一家独立发布机构的完整正文，核对其是否引用同一原始报告。",
+      "reasonCodes": [
+        "MARKET_INDEPENDENT_SOURCES_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ]
+    },
+    {
+      "text": "查找明确披露统计期、统计范围及适用单位和币种的原始资料。",
+      "reasonCodes": [
+        "MARKET_NUMERIC_SCOPE_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ]
+    }
+  ],
+  "evidenceRecords": [
+    {
+      "id": "ev_8fa53f70-1acf-4b04-8fd0-a1e38ad246d3",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.743Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_cb320aec-2f0b-405a-a46e-d8d6cc954c24",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.747Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0de11049-e855-4595-819d-561c7dec429e",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.749Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_d8eebe3a-ef5b-4a55-8667-1e1623d4bc53",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.751Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_dad3a4c9-43c4-4606-8c2b-3b725bd25ad4",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.753Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_367c7b5b-73f8-40af-bd92-9176fe9f3fb8",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "search_snippet",
+      "title": "Review Statistics Bureau",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.755Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_bf014433-3834-4b48-a700-a1cbca975df6",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.743Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_22581965-e3cb-48e4-9953-a6d8073b1f96",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.747Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_365983ca-898f-4955-b535-9de463a24de6",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.749Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_739cefab-b304-466a-84ab-9f8e904a361a",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.751Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_0fba75d7-ec4a-4cc6-858c-e752e77aaf47",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.753Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_3b463739-9a13-4181-b392-f391a908219d",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "search_snippet",
+      "title": "Review Channel Association",
+      "excerpt": "",
+      "retrievedAt": "2026-12-03T13:36:59.755Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_d29ac419-0631-44fe-be05-8cf21b0cb033",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "This figure is not correct.",
+      "retrievedAt": "2026-12-03T13:36:59.763Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_7aae4492-dd70-4cb4-b83d-dcae883613ec",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "Publisher: Review Statistics Bureau",
+      "retrievedAt": "2026-12-03T13:36:59.763Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_eb063c36-ba28-45e3-8868-484c04a7ca31",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "In 2023, Saudi Arabia imports of office furniture totaled SAR 3.6 million.",
+      "retrievedAt": "2026-12-03T13:36:59.763Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_8d181ae5-de02-471c-85de-ae41c4f69d04",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "sourceType": "public_page",
+      "title": "Review Statistics Bureau",
+      "excerpt": "In 2024, Saudi Arabia imports of office furniture totaled SAR 2.4 million.",
+      "retrievedAt": "2026-12-03T13:36:59.763Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_b2be2a01-97d6-4053-bd65-9d222fa66ace",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "public_page",
+      "title": "Review Channel Association",
+      "excerpt": "Publisher: Review Channel Association",
+      "retrievedAt": "2026-12-03T13:36:59.771Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "sourceType": "public_page",
+      "title": "Review Channel Association",
+      "excerpt": "In Saudi Arabia, office furniture is listed by equipment wholesalers.",
+      "retrievedAt": "2026-12-03T13:36:59.771Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://market-statistics.invalid/pages/source-a",
+      "finalUrl": "https://market-statistics.invalid/pages/source-a",
+      "status": "succeeded",
+      "reason": null,
+      "retrievedAt": "2026-12-03T13:36:59.763Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_d29ac419-0631-44fe-be05-8cf21b0cb033",
+        "ev_7aae4492-dd70-4cb4-b83d-dcae883613ec",
+        "ev_eb063c36-ba28-45e3-8868-484c04a7ca31",
+        "ev_8d181ae5-de02-471c-85de-ae41c4f69d04"
+      ],
+      "publisher": "Review Statistics Bureau",
+      "originalSource": "Review Statistics Bureau",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_7aae4492-dd70-4cb4-b83d-dcae883613ec"
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_d29ac419-0631-44fe-be05-8cf21b0cb033",
+          "block": 2,
+          "sentence": 1,
+          "scope": [],
+          "links": []
+        },
+        {
+          "evidenceId": "ev_7aae4492-dd70-4cb4-b83d-dcae883613ec",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": []
+        },
+        {
+          "evidenceId": "ev_eb063c36-ba28-45e3-8868-484c04a7ca31",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": []
+        },
+        {
+          "evidenceId": "ev_8d181ae5-de02-471c-85de-ae41c4f69d04",
+          "block": 2,
+          "sentence": 0,
+          "scope": [],
+          "links": []
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "16f6998b57bad381d1072d8715f840b6fe097913f7215bc69a0f7ad760f0e17f",
+      "truncated": false
+    },
+    {
+      "id": "doc_2",
+      "url": "https://market-channels.invalid/pages/source-b",
+      "finalUrl": "https://market-channels.invalid/pages/source-b",
+      "status": "succeeded",
+      "reason": null,
+      "retrievedAt": "2026-12-03T13:36:59.771Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_b2be2a01-97d6-4053-bd65-9d222fa66ace",
+        "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861"
+      ],
+      "publisher": "Review Channel Association",
+      "originalSource": "Review Channel Association",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_b2be2a01-97d6-4053-bd65-9d222fa66ace"
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_b2be2a01-97d6-4053-bd65-9d222fa66ace",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": []
+        },
+        {
+          "evidenceId": "ev_ecd09baf-7b00-409e-a600-d8f74d0d9861",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": []
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "4124da34d95e57b18c9522037da42b0d9affe5939b0d02cf458209ca3a2422d0",
+      "truncated": false
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "office furniture Saudi Arabia imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "office furniture Saudi Arabia industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "office furniture Saudi Arabia wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "ar",
+      "query": "office furniture SA trade statistics",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "ar",
+      "query": "office furniture SA trade association",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "ar",
+      "query": "office furniture SA retail market survey",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.732Z",
+      "completedAt": "2026-12-03T13:36:59.744Z",
+      "durationMs": 12,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.744Z",
+      "completedAt": "2026-12-03T13:36:59.747Z",
+      "durationMs": 3,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.747Z",
+      "completedAt": "2026-12-03T13:36:59.749Z",
+      "durationMs": 2,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.749Z",
+      "completedAt": "2026-12-03T13:36:59.751Z",
+      "durationMs": 2,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.751Z",
+      "completedAt": "2026-12-03T13:36:59.753Z",
+      "durationMs": 2,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 2,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-03T13:36:59.753Z",
+      "completedAt": "2026-12-03T13:36:59.755Z",
+      "durationMs": 2,
+      "transportStarted": true
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.743Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_8fa53f70-1acf-4b04-8fd0-a1e38ad246d3"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture SA trade association",
+      "queryId": "market:5",
+      "language": "ar",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.747Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_cb320aec-2f0b-405a-a46e-d8d6cc954c24"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.749Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_0de11049-e855-4595-819d-561c7dec429e"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.751Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_d8eebe3a-ef5b-4a55-8667-1e1623d4bc53"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture SA trade statistics",
+      "queryId": "market:4",
+      "language": "ar",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.753Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_dad3a4c9-43c4-4606-8c2b-3b725bd25ad4"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-statistics.invalid/pages/source-a",
+      "provider": "serpapi",
+      "query": "office furniture SA retail market survey",
+      "queryId": "market:6",
+      "language": "ar",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.755Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Review Statistics Bureau",
+      "snippet": "",
+      "evidenceId": "ev_367c7b5b-73f8-40af-bd92-9176fe9f3fb8"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.743Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_bf014433-3834-4b48-a700-a1cbca975df6"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture SA trade association",
+      "queryId": "market:5",
+      "language": "ar",
+      "stage": "industry",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.747Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_22581965-e3cb-48e4-9953-a6d8073b1f96"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia imports public statistics",
+      "queryId": "market:1",
+      "language": "en",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.749Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_365983ca-898f-4955-b535-9de463a24de6"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture Saudi Arabia wholesale distribution",
+      "queryId": "market:3",
+      "language": "en",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.751Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_739cefab-b304-466a-84ab-9f8e904a361a"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture SA trade statistics",
+      "queryId": "market:4",
+      "language": "ar",
+      "stage": "statistics",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.753Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_0fba75d7-ec4a-4cc6-858c-e752e77aaf47"
+    },
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/source-b",
+      "provider": "serpapi",
+      "query": "office furniture SA retail market survey",
+      "queryId": "market:6",
+      "language": "ar",
+      "stage": "channels",
+      "discoveredAt": "2026-12-03T13:36:59.732Z",
+      "retrievedAt": "2026-12-03T13:36:59.755Z",
+      "sourceRecordId": null,
+      "documentId": "doc_2",
+      "title": "Review Channel Association",
+      "snippet": "",
+      "evidenceId": "ev_3b463739-9a13-4181-b392-f391a908219d"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "market-statistics.invalid",
+      "url": "https://market-statistics.invalid/pages/source-a",
+      "attempt": 1,
+      "startedAt": "2026-12-03T13:36:59.758Z",
+      "transportStarted": true,
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2026-12-03T13:36:59.763Z",
+      "durationMs": 5
+    },
+    {
+      "host": "market-channels.invalid",
+      "url": "https://market-channels.invalid/pages/source-b",
+      "attempt": 2,
+      "startedAt": "2026-12-03T13:36:59.759Z",
+      "transportStarted": true,
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2026-12-03T13:36:59.771Z",
+      "durationMs": 12
+    }
+  ],
+  "modelExecutions": [],
+  "coverage": {
+    "targetCountry": "SA",
+    "targetProduct": "office furniture",
+    "horizon": "当前公开资料",
+    "applicability": {
+      "country": [
+        "target"
+      ],
+      "product": [
+        "target"
+      ],
+      "time": "source_periods_only",
+      "sourcePeriods": [],
+      "forecastObserved": false
+    },
+    "usableObservations": 1,
+    "independentSourceGroups": [
+      {
+        "documentIds": [
+          "doc_2"
+        ],
+        "originKeys": [
+          "review channel association"
+        ],
+        "qualifies": true
+      }
+    ],
+    "independentBodySources": 1,
+    "plannedDocuments": 2,
+    "unselectedDocuments": 0,
+    "materialGaps": []
+  },
+  "budgetUsage": {
+    "search": 6,
+    "page": 2,
+    "modelRequests": 0,
+    "activeDurationMs": 46,
+    "startedAt": "2026-12-03T13:36:59.731Z",
+    "deadlineAt": "2026-12-03T13:39:59.731Z",
+    "limits": {
+      "maxSearchCalls": 6,
+      "maxPageRequests": 12,
+      "activeTimeoutMs": 180000,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "maxModelRequests": 0
+    },
+    "cost": null,
+    "reasons": [],
+    "wallDurationMs": 47
+  },
+  "id": "e36e9bac-f3b9-4247-83f4-5db09f911f7c",
+  "version": 1
+}

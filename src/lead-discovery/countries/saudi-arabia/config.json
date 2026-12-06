@@ -1,0 +1,19 @@
+{
+  "country": "SA",
+  "name": "Saudi Arabia",
+  "countryAliases": ["السعودية", "المملكة العربية السعودية"],
+  "primaryLanguage": "ar",
+  "languages": ["ar", "en"],
+  "currency": "SAR",
+  "hsDigits": 12,
+  "cities": ["Riyadh", "Jeddah", "Dammam", "Mecca", "Medina"],
+  "companySuffixes": ["شركة", "مؤسسة", "LLC", "Ltd."],
+  "buyerRoles": {
+    "importer": { "ar": "مستورد", "en": "importer" },
+    "distributor": { "ar": "موزع", "en": "distributor" },
+    "wholesaler": { "ar": "تاجر جملة", "en": "wholesaler" },
+    "trading_company": { "ar": "شركة تجارية", "en": "trading company" },
+    "manufacturer": { "ar": "مصنع", "en": "manufacturer" }
+  },
+  "hsMappings": []
+}

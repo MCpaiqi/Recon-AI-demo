@@ -1,0 +1,20 @@
+{
+  "country": "VN",
+  "hsDigits": 8,
+  "datasetType": "seed_reference",
+  "complete": false,
+  "authoritative": false,
+  "source": "vietnam_seed_tariff_mapping",
+  "sourceUrl": "",
+  "description": "Seed/reference data retained from the repository's original Vietnam fixture. This is not a complete or official Vietnam tariff database.",
+  "records": [
+    {
+      "globalHs6": "732410",
+      "countryHsCode": "73241010",
+      "description": "Kitchen sinks of stainless steel",
+      "keywords": ["kitchen sink", "stainless steel", "sink"],
+      "confidence": 0.8,
+      "reason": "Existing repository seed candidate for stainless-steel kitchen sinks; official tariff verification is still required."
+    }
+  ]
+}

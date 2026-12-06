@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v12",
+  "previousReportId": null,
+  "inputHash": "b7c462024dc6295c0f4eaf725fd62da47507da5771cede14653b849aa81f4ab9",
+  "input": {
+    "product": "不锈钢厨房水槽",
+    "country": {
+      "raw": "VN",
+      "code": "VN",
+      "name": "Vietnam"
+    },
+    "horizon": "未来 90 天"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2025-06-17T12:00:00.000Z",
+  "collectionState": null,
+  "resultStatus": "partial",
+  "reasons": [
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED"
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE"
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED"
+    }
+  ],
+  "modelMode": "openai",
+  "summary": {
+    "text": "已取得有限市场资料，仍有待核查的来源或口径。 来源原文 “Vietnam retailers carry stainless steel kitchen sinks in specialist showrooms.”",
+    "factIds": [
+      "fact_ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+    ],
+    "evidenceIds": [
+      "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact_ev_193ab1bd-6149-4174-a4e0-a89307b023a4",
+      "field": "source_observation",
+      "value": "Vietnam retailers carry stainless steel kitchen sinks in specialist showrooms.",
+      "status": "supported",
+      "verifiedAt": null,
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev_193ab1bd-6149-4174-a4e0-a89307b023a4",
+          "quote": "Vietnam retailers carry stainless steel kitchen sinks in specialist showrooms."
+        }
+      ],
+      "applicability": {
+        "country": "target",
+        "product": "target",
+        "source": "body"
+      }
+    }
+  ],
+  "analysis": [
+    {
+      "id": "analysis_source_scope",
+      "kind": "source_scope",
+      "text": "这些观察应按来源披露的国家、产品、统计期和样本范围解读。",
+      "status": "inferred",
+      "factIds": [
+        "fact_ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ],
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "code": "MARKET_INDEPENDENT_SOURCES_NEEDED",
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ]
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE",
+      "evidenceIds": []
+    },
+    {
+      "code": "MARKET_NUMERIC_SCOPE_NEEDED",
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ]
+    }
+  ],
+  "nextSteps": [
+    {
+      "text": "寻找另一家独立发布机构的完整正文，核对其是否引用同一原始报告。",
+      "reasonCodes": [
+        "MARKET_INDEPENDENT_SOURCES_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ]
+    },
+    {
+      "text": "检查未完成的搜索条件或供应商状态，恢复后显式刷新报告。",
+      "reasonCodes": [
+        "MARKET_QUERY_INCOMPLETE"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "text": "查找明确披露统计期、统计范围及适用单位和币种的原始资料。",
+      "reasonCodes": [
+        "MARKET_NUMERIC_SCOPE_NEEDED"
+      ],
+      "evidenceIds": [
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ]
+    }
+  ],
+  "evidenceRecords": [
+    {
+      "id": "ev_ff3657b6-8fd8-454a-9954-16d66db4bac2",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "search_snippet",
+      "title": "Fixture market page",
+      "excerpt": "",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "fixture",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_94235dfc-6eac-4736-8139-3b19064a2777",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Publisher: Fixture Regional Source",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_337a65ee-fe8e-4d41-aa6b-d0e27447116e",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Those tables are reproduced on this page.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_193ab1bd-6149-4174-a4e0-a89307b023a4",
+      "sourceUrl": "https://one.example/fixture/0",
+      "sourceType": "public_page",
+      "title": "Fixture market page",
+      "excerpt": "Vietnam retailers carry stainless steel kitchen sinks in specialist showrooms.",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://one.example/fixture/0",
+      "finalUrl": "https://one.example/fixture/0",
+      "status": "succeeded",
+      "selection": {
+        "rank": 1,
+        "score": 3,
+        "reasons": [
+          "new_host"
+        ],
+        "selected": true
+      },
+      "reason": null,
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_94235dfc-6eac-4736-8139-3b19064a2777",
+        "ev_337a65ee-fe8e-4d41-aa6b-d0e27447116e",
+        "ev_193ab1bd-6149-4174-a4e0-a89307b023a4"
+      ],
+      "publisher": "Fixture Regional Source",
+      "originalSource": null,
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_94235dfc-6eac-4736-8139-3b19064a2777",
+        "ev_337a65ee-fe8e-4d41-aa6b-d0e27447116e"
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_94235dfc-6eac-4736-8139-3b19064a2777",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        },
+        {
+          "evidenceId": "ev_337a65ee-fe8e-4d41-aa6b-d0e27447116e",
+          "block": 1,
+          "sentence": 1,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        },
+        {
+          "evidenceId": "ev_193ab1bd-6149-4174-a4e0-a89307b023a4",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": false
+        }
+      ],
+      "isReproduction": true,
+      "bodyHash": "b8d5bc06daf847451e080d27bb8742e24b24f8a365c0ce1f0b84d8c2e866511c",
+      "truncated": false
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam thống kê nhập khẩu",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam báo cáo ngành hiệp hội",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "vi",
+      "query": "chậu rửa chén inox Việt Nam kênh phân phối bán buôn",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 1,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "fixture",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://one.example/fixture/0",
+      "provider": "fixture",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T13:22:47.300Z",
+      "retrievedAt": "2025-06-17T12:00:00.000Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture market page",
+      "snippet": "",
+      "evidenceId": "ev_ff3657b6-8fd8-454a-9954-16d66db4bac2"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "one.example",
+      "url": "https://one.example/fixture/0",
+      "attempt": 1,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0
+    }
+  ],
+  "modelExecutions": [
+    {
+      "attemptId": "model_1",
+      "protocol": "responses",
+      "status": "succeeded",
+      "reason": null,
+      "httpStatus": 200,
+      "startedAt": "2025-06-17T12:00:00.000Z",
+      "completedAt": "2025-06-17T12:00:00.000Z",
+      "durationMs": 0,
+      "validation": {
+        "json": "parsed",
+        "business": "accepted",
+        "rejectionCode": null
+      }
+    }
+  ],
+  "coverage": {
+    "targetCountry": "VN",
+    "targetProduct": "不锈钢厨房水槽",
+    "horizon": "未来 90 天",
+    "applicability": {
+      "country": [
+        "target"
+      ],
+      "product": [
+        "target"
+      ],
+      "time": "source_periods_only",
+      "sourcePeriods": [],
+      "forecastObserved": false
+    },
+    "usableObservations": 1,
+    "independentSourceGroups": [
+      {
+        "documentIds": [
+          "doc_1"
+        ],
+        "originKeys": [],
+        "qualifies": false
+      }
+    ],
+    "independentBodySources": 0,
+    "plannedDocuments": 1,
+    "unselectedDocuments": 0,
+    "materialGaps": [
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:5",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:1",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:3",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:4",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:6",
+        "provider": "fixture",
+        "reason": "search_budget_exhausted"
+      }
+    ]
+  },
+  "budgetUsage": {
+    "limits": {
+      "maxSearchCalls": 1,
+      "maxPageRequests": 12,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "activeTimeoutMs": 180000
+    },
+    "startedAt": "2025-06-17T12:00:00.000Z",
+    "deadlineAt": "2025-06-17T12:03:00.000Z",
+    "reasons": [
+      "search_budget_exhausted"
+    ],
+    "search": 1,
+    "page": 1,
+    "modelRequests": 1,
+    "activeDurationMs": 10,
+    "wallDurationMs": 10,
+    "cost": null
+  },
+  "id": "f20c6327-4794-45c0-9422-98675dd57716",
+  "version": 1
+}

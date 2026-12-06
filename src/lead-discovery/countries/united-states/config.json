@@ -1,0 +1,19 @@
+{
+  "country": "US",
+  "name": "United States",
+  "countryAliases": ["USA", "United States of America"],
+  "primaryLanguage": "en",
+  "languages": ["en"],
+  "currency": "USD",
+  "hsDigits": 10,
+  "cities": ["New York", "Los Angeles", "Chicago", "Houston", "Miami"],
+  "companySuffixes": ["LLC", "Inc.", "Corporation", "Corp."],
+  "buyerRoles": {
+    "importer": { "en": "importer" },
+    "distributor": { "en": "distributor" },
+    "wholesaler": { "en": "wholesaler" },
+    "trading_company": { "en": "trading company" },
+    "manufacturer": { "en": "manufacturer" }
+  },
+  "hsMappings": []
+}

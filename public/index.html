@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recon AI · 外贸市场与客户开发</title>
+    <meta name="description" content="面向外贸团队的潜客挖掘与市场调研工作台。" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><path d="M13 8c8 0 13 4 13 11 0 5-3 9-8 11v10H9V19c0-6 1-9 4-11Z"/><path d="M29 5c7 2 11 7 11 13 0 5-2 9-7 12 5 2 8 6 9 12h-9c-2-6-6-9-12-10 9-4 12-9 8-16-2-3-3-7 0-11Z" opacity=".72"/><circle cx="10" cy="9" r="4" opacity=".55"/></svg>
+          </div>
+          <div>
+            <div class="brand-name">RECON AI</div>
+            <div class="brand-caption">外贸情报工作台</div>
+          </div>
+        </div>
+
+        <div class="nav-section-label">工作台</div>
+        <nav class="nav-stack">
+          <button class="nav-item active" data-view="overview" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m12 3 1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Z"/><path d="m18.5 14 .9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1Z"/></svg></span>
+            <span>项目总览</span>
+          </button>
+          <button class="nav-item" data-view="prospects" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5M10.5 7.5v6M7.5 10.5h6"/></svg></span>
+            <span>潜客挖掘</span>
+          </button>
+          <button class="nav-item" data-view="research" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 19V9m0 10h16M8 15l4-5 3 2 5-7"/><circle cx="8" cy="15" r="1"/><circle cx="12" cy="10" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="20" cy="5" r="1"/></svg></span>
+            <span>市场调研</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="profile-row" id="sidebar-profile" type="button">
+            <span class="avatar js-profile-avatar">＋</span>
+            <span class="profile-copy"><strong id="sidebar-profile-name">登录 / 注册</strong><small id="sidebar-profile-role">创建自定义 Profile</small></span>
+            <span class="more" id="sidebar-profile-more">⌄</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>工作台</span><span class="slash">/</span><span id="breadcrumb-current">项目总览</span></div>
+          <div class="topbar-actions">
+            <details class="system-state">
+              <summary id="system-state-text">正在读取模型与搜索状态</summary>
+              <div class="system-capabilities">
+                <span id="page-fetch-state">页面抓取 · 正在读取</span>
+                <span id="trade-data-state">贸易数据 · 正在读取</span>
+              </div>
+            </details>
+            <button class="avatar small js-profile-avatar" id="top-profile" type="button" title="登录或注册">＋</button>
+          </div>
+        </header>
+
+        <div class="page-wrap">
+          <aside class="demo-notice" data-demo-mode aria-label="演示模式" hidden>
+            <p><strong>演示模式</strong><span>固定样本、虚构企业与合成统计</span></p>
+            <a data-demo-market>返回示例市场报告</a>
+          </aside>
+          <section class="view-section active" id="view-overview">
+            <section class="overview-intro">
+              <h1>从市场机会到客户开发</h1>
+              <p>研究目标市场，找到匹配企业，再用可查证的资料准备第一次商务联系。</p>
+            </section>
+            <section class="project-panel panel" aria-labelledby="project-title">
+              <div class="project-brief">
+                <p class="project-label" data-project-label>研究项目</p>
+                <h2 id="project-title" data-project-product>选择产品与目标市场</h2>
+                <p class="project-market" data-project-market hidden></p>
+                <div class="project-actions">
+                  <a class="primary-button" data-demo-market hidden>进入示例工作流</a>
+                  <a class="primary-button" data-saved-market hidden>查看已打开的市场报告</a>
+                  <button class="soft-button" data-action="focus-research-form" type="button">市场调研</button>
+                  <button class="soft-button" data-action="focus-prospect-form" type="button">潜客挖掘</button>
+                </div>
+              </div>
+              <div class="project-route">
+                <h3>客户开发流程</h3>
+                <ol>
+                  <li><strong>市场分析</strong><span>理解市场数据与范围</span></li>
+                  <li><strong>潜客发现</strong><span>筛选匹配行业和渠道</span></li>
+                  <li><strong>企业研究</strong><span>核对公开业务与联系方式</span></li>
+                  <li><strong>客户开发</strong><span>确定切入点，编辑英文开发信</span></li>
+                </ol>
+              </div>
+            </section>
+            <section class="project-records" data-project-records aria-labelledby="project-records-title" hidden>
+              <h2 id="project-records-title">继续已保存的工作</h2>
+              <a data-project-discovery hidden></a>
+              <a data-project-dossier hidden></a>
+            </section>
+          </section>
+
+          <section class="view-section" id="view-prospects">
+            <div class="hero">
+              <h1>寻找潜在客户</h1>
+              <p>按产品、HS 候选和当地行业用词查找企业，查看匹配条件和公开联系方式。</p>
+            </div>
+
+            <section class="h2-context panel" data-h2-context aria-label="市场与发现上下文" hidden>
+              <div data-discovery-workflow></div>
+              <div class="h2-context-head">
+                <p data-h2-context-title></p>
+                <button class="table-tool" type="button" data-h2-back-market hidden>返回市场简报</button>
+              </div>
+              <p data-h2-status role="status"></p>
+              <ul data-h2-hs-list hidden></ul>
+              <button class="table-tool" type="button" data-h2-retry hidden>重新读取</button>
+            </section>
+
+            <form id="prospect-form" class="query-card panel">
+              <label class="query-field query-main-field"><span>产品名称</span><input name="product" placeholder="例如：不锈钢厨房水槽、宠物旅行水杯" required /></label>
+              <label class="query-field"><span>产品描述</span><textarea name="description" rows="3" placeholder="可补充材质、用途、规格或应用场景"></textarea></label>
+              <div class="query-footer">
+                <div class="query-options">
+                  <label><span>目标国家</span><select name="country" required><option value="" selected disabled>选择目标国家</option><option value="VN">越南 · Vietnamese</option><option value="US">美国 · English</option><option value="SA">沙特 · العربية</option><option value="MX">墨西哥 · Español</option></select></label>
+                  <label><span>可选 HS Code</span><input name="hsCode" inputmode="numeric" placeholder="例如 732410" /></label>
+                  <label><span>目标客户</span><select name="targetCompanyType"><option value="importer">进口商</option><option value="distributor">分销商</option><option value="wholesaler">批发商</option><option value="trading_company">贸易公司</option><option value="manufacturer">制造商</option></select></label>
+                  <span class="query-note"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>HS 候选需人工确认</span>
+                </div>
+                <button class="primary-button" type="submit"><span data-prospect-submit-label>开始挖掘潜客</span><svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+              </div>
+            </form>
+
+            <div class="recommend-row compact-recommend">
+              <span>输入示例</span>
+              <div class="suggestion-strip"><button data-prospect-suggestion="不锈钢厨房水槽" data-country="VN" type="button">越南水槽进口商</button><button data-prospect-suggestion="stainless steel kitchen sink" data-country="SA" type="button">沙特水槽买家</button><button data-prospect-suggestion="fregadero de acero inoxidable" data-country="MX" type="button">墨西哥水槽买家</button></div>
+            </div>
+
+            <section class="results-panel panel">
+              <div class="panel-header results-header"><div><span class="section-accent"></span><h2 id="prospect-result-title">潜客结果</h2></div></div>
+              <div id="prospect-run-status" class="run-status" role="status" hidden></div>
+              <div id="dossier-recovery" class="run-status dossier-recovery" role="status" aria-live="polite" hidden></div>
+              <div id="discovery-summary" class="run-status discovery-summary" hidden></div>
+              <div class="run-status discovery-review-feedback" aria-live="polite" hidden></div>
+
+              <details class="keyword-disclosure">
+                <summary><span><svg viewBox="0 0 24 24"><path d="m12 3 1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Z"/></svg>搜索词与 HS 编码计划</span><small>点击展开</small></summary>
+                <section id="keyword-plan" class="keyword-plan"><div class="keyword-plan-empty"><strong>提交产品后查看搜索词与 HS 候选。</strong></div></section>
+              </details>
+              <details id="discovery-query-log" class="keyword-disclosure" hidden>
+                <summary>检索记录</summary>
+                <div class="discovery-query-log-body"></div>
+              </details>
+
+              <div class="prospect-toolbar">
+                <div class="prospect-toolbar-group">
+                  <button id="prospect-filter-button" class="table-tool" type="button"><svg viewBox="0 0 24 24"><path d="M4 5h16l-6 7v5l-4 2v-7L4 5Z"/></svg><span>筛选</span></button>
+                  <button id="prospect-sort-button" class="table-tool" type="button"><svg viewBox="0 0 24 24"><path d="M8 7h11M8 12h8M8 17h5M4 5v14m0 0-2-2m2 2 2-2"/></svg><span>排序</span></button>
+                  <label class="prospect-search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="prospect-search" type="search" placeholder="搜索公司、行业或市场" aria-label="搜索潜客结果" /></label>
+                  <span id="prospect-select-count" class="selected-count">已选 0 项</span>
+                </div>
+                <div class="prospect-toolbar-group toolbar-actions">
+                  <button class="table-tool" data-prospect-action="export" type="button" disabled>导出 CSV（暂未提供）</button>
+                  <button class="table-tool batch-button" data-prospect-action="research" type="button" disabled>批量企业研究</button>
+                </div>
+              </div>
+
+              <section id="company-research-batch" class="batch-panel" aria-label="批量企业研究" hidden></section>
+              <dialog id="batch-review-confirm" class="batch-dialog" aria-labelledby="batch-review-title">
+                <h3 id="batch-review-title">当前审核尚未保存</h3>
+                <p>可留在当前结果，先保存审核再查看档案。</p>
+                <form method="dialog" class="batch-actions">
+                  <button class="table-tool batch-button" value="stay" autofocus>留在当前结果</button>
+                  <button class="table-tool batch-button" value="discard">放弃未保存编辑并查看</button>
+                </form>
+              </dialog>
+              <div class="prospect-workspace">
+                <div class="prospect-table-pane">
+                  <div id="prospect-results" class="prospect-results"></div>
+                </div>
+                <aside id="prospect-inline-detail" class="prospect-inline-detail" aria-label="潜客详情">
+                  <div class="detail-tabs"><h3>潜客详情</h3></div>
+                  <div class="prospect-detail-content js-prospect-detail-content"><div class="inline-detail-empty"><strong>暂无企业详情</strong></div></div>
+                </aside>
+              </div>
+            </section>
+          </section>
+
+          <section class="view-section" id="view-research">
+            <div class="hero">
+              <h1>市场调研</h1>
+              <p>查看目标国家的公开市场资料、逐值引文与待核查事项。</p>
+            </div>
+
+            <details class="research-query-tools" open>
+              <summary>调整调研条件</summary>
+              <form id="research-form" class="query-card research-query panel">
+                <label class="query-field query-main-field"><span>产品</span><input name="product" placeholder="例如：不锈钢厨房水槽" required /></label>
+                <div class="query-footer">
+                  <div class="query-options">
+                    <label><span>目标国家</span><input name="country" list="research-markets" placeholder="越南 / VN、沙特阿拉伯 / SA" required /></label>
+                    <datalist id="research-markets"><option value="VN">越南</option><option value="SA">沙特阿拉伯</option></datalist>
+                    <label><span>关注窗口（可选）</span><input name="horizon" placeholder="当前公开资料" /></label>
+                  </div>
+                  <button class="primary-button" type="submit">生成市场简报<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+                </div>
+              </form>
+
+              <div class="recommend-row compact-recommend">
+                <span>输入示例</span>
+                <div class="suggestion-strip">
+                  <button data-market-example="不锈钢厨房水槽" data-country="VN" type="button">越南 · 不锈钢厨房水槽</button>
+                  <button data-market-example="办公家具" data-country="SA" type="button">沙特阿拉伯 · 办公家具</button>
+                </div>
+              </div>
+            </details>
+
+            <section id="market-panel" class="report-panel panel" aria-labelledby="market-panel-title">
+              <div class="panel-header results-header"><div><span class="section-accent blue-accent"></span><h2 id="market-panel-title">市场简报</h2></div></div>
+              <p id="market-status" class="market-notice" role="status" tabindex="-1"></p>
+              <p id="market-draft-notice" class="market-notice" hidden>表单已修改，当前仍显示已保存的报告。</p>
+              <p id="market-history" class="market-notice" hidden>正在查看历史版本。</p>
+              <div class="market-actions">
+                <button class="soft-button" data-market-action="refresh" aria-describedby="market-refresh-note" hidden type="button">重新采集此报告</button>
+                <button class="soft-button" data-market-action="readPrevious" hidden type="button">查看上一版</button>
+                <button class="soft-button" data-market-action="returnToCurrent" hidden type="button">返回本次报告</button>
+                <button class="soft-button" data-market-action="retryRead" hidden type="button">重新读取</button>
+              </div>
+              <p id="market-refresh-note" class="market-notice" hidden>重新采集会使用此报告的输入重新取得资料。</p>
+              <section id="market-receipt" class="market-receipt" hidden></section>
+              <div id="research-empty" class="report-empty">
+                <div class="empty-orbit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l4-5 3 2 5-7"/></svg></div>
+                <h2>尚无市场简报</h2>
+                <p>填写产品和目标国家后生成。</p>
+              </div>
+              <div id="market-report-body" aria-busy="false"></div>
+            </section>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div id="prospect-drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true">
+      <aside class="prospect-drawer" role="dialog" aria-modal="true" aria-labelledby="prospect-drawer-title">
+        <div class="drawer-header"><h2 id="prospect-drawer-title">企业详情</h2><button class="modal-close drawer-close" id="close-prospect-drawer" type="button" aria-label="返回潜客列表" title="返回潜客列表">×</button></div>
+        <div class="prospect-detail-content js-prospect-detail-content"></div>
+      </aside>
+    </div>
+
+    <div id="profile-modal" class="modal-backdrop hidden" aria-hidden="true">
+      <section class="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title">
+        <button class="modal-close" id="close-profile-modal" type="button" title="关闭">×</button>
+        <div id="auth-panel">
+          <div class="modal-mark">R</div><div class="section-kicker">RECON ACCOUNT</div><h2 id="account-modal-title">登录你的工作台</h2><p class="modal-subtitle">设置你的姓名、职位和头像。</p>
+          <div class="auth-tabs" role="tablist"><button class="auth-tab active" type="button" data-auth-view="login">登录</button><button class="auth-tab" type="button" data-auth-view="register">注册</button></div>
+          <form id="login-form" class="account-form"><label>邮箱<input name="email" type="email" autocomplete="email" placeholder="name@company.com" required /></label><label>密码<input name="password" type="password" autocomplete="current-password" placeholder="输入密码" required /></label><button class="submit-button" type="submit">登录工作台</button></form>
+          <form id="register-form" class="account-form hidden"><label>姓名<input name="name" autocomplete="name" placeholder="你的姓名" minlength="2" maxlength="40" required /></label><label>职位 / 身份<input name="role" placeholder="例如：外贸负责人" maxlength="50" /></label><label>邮箱<input name="email" type="email" autocomplete="email" placeholder="name@company.com" required /></label><label>密码<input name="password" type="password" autocomplete="new-password" placeholder="至少 8 个字符" minlength="8" maxlength="128" required /></label><button class="submit-button" type="submit">创建 Profile</button></form>
+        </div>
+        <div id="profile-panel" class="hidden">
+          <div class="profile-modal-header"><span class="avatar large js-profile-avatar">R</span><div><div class="section-kicker">YOUR PROFILE</div><h2 id="profile-panel-title">编辑个人资料</h2><p id="profile-email"></p></div></div>
+          <form id="profile-form" class="account-form"><label>显示名称<input name="name" minlength="2" maxlength="40" required /></label><label>职位 / 身份<input name="role" maxlength="50" placeholder="例如：外贸负责人" /></label><fieldset class="color-field"><legend>头像颜色</legend><div class="avatar-swatches"><label title="暖橙"><input type="radio" name="avatarColor" value="peach" /><span class="swatch peach"></span></label><label title="青柠"><input type="radio" name="avatarColor" value="lime" /><span class="swatch lime"></span></label><label title="湖蓝"><input type="radio" name="avatarColor" value="cyan" /><span class="swatch cyan"></span></label><label title="淡紫"><input type="radio" name="avatarColor" value="violet" /><span class="swatch violet"></span></label><label title="珊瑚"><input type="radio" name="avatarColor" value="rose" /><span class="swatch rose"></span></label></div></fieldset><button class="submit-button" type="submit">保存修改</button></form>
+          <button class="logout-button" id="logout-button" type="button">退出登录</button>
+        </div>
+      </section>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <template id="outreach-template">
+      <section id="outreach-panel" class="outreach-panel" aria-labelledby="outreach-title" tabindex="-1" hidden>
+        <header class="outreach-header">
+          <div><h3 id="outreach-title">客户开发</h3><p data-outreach-company></p></div>
+          <button type="button" class="table-tool" data-outreach-close>返回企业档案</button>
+        </header>
+        <p class="outreach-status" data-outreach-status role="status"></p>
+        <form data-outreach-form>
+          <details class="outreach-supplier">
+            <summary>添加供应方资料（选填）</summary>
+            <div class="outreach-fields">
+              <label>公司名称<input name="companyName" maxlength="120" /></label>
+              <label>产品型号<input name="model" maxlength="120" /></label>
+              <label>规格<input name="specifications" maxlength="400" /></label>
+              <label>OEM 能力<input name="oem" maxlength="160" /></label>
+              <label>认证<input name="certifications" maxlength="280" /></label>
+              <label>起订量<input name="moq" maxlength="120" /></label>
+              <label>交期<input name="leadTime" maxlength="120" /></label>
+              <label>供应优势<input name="strengths" maxlength="400" /></label>
+            </div>
+          </details>
+          <button type="submit" class="primary-button" data-outreach-generate>生成策略和草稿</button>
+        </form>
+        <div data-outreach-result hidden>
+          <h4>开发策略</h4>
+          <div data-outreach-strategy></div>
+          <section class="outreach-email">
+            <div class="outreach-result-header"><h4>英文开发信</h4><span data-outreach-mode></span></div>
+            <div class="outreach-edit">
+              <label>主题<input lang="en" data-outreach-subject /></label>
+              <label>正文<textarea lang="en" data-outreach-body rows="10"></textarea></label>
+              <div class="outreach-copy-actions">
+                <button type="button" class="table-tool" data-outreach-copy="subject">复制主题</button>
+                <button type="button" class="table-tool" data-outreach-copy="body">复制正文</button>
+                <button type="button" class="table-tool copy-complete" data-outreach-copy="full">复制完整邮件</button>
+              </div>
+              <p class="outreach-copy-feedback" data-outreach-copy-status role="status"></p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </template>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

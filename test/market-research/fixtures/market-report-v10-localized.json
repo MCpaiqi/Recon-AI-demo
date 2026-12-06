@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "recipeVersion": "market-report-v10",
+  "previousReportId": null,
+  "inputHash": "3d6dd21f98d6f119fefe45395189e3d2cd57f3a52eea340fc1b9c5e8029a8e93",
+  "input": {
+    "product": "stainless steel kitchen sinks",
+    "country": {
+      "raw": "VN",
+      "code": "VN",
+      "name": "Vietnam"
+    },
+    "horizon": "Future 90 days"
+  },
+  "evidenceOrigin": "fixture",
+  "generatedAt": "2026-12-05T08:44:44.907Z",
+  "collectionState": null,
+  "resultStatus": "unavailable",
+  "reasons": [
+    {
+      "code": "MARKET_NO_OBSERVATIONS"
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE"
+    }
+  ],
+  "modelMode": "not_used",
+  "summary": {
+    "text": "本次公开资料不足以形成有依据的目标市场结论。",
+    "factIds": [],
+    "evidenceIds": []
+  },
+  "facts": [],
+  "analysis": [],
+  "uncertainties": [
+    {
+      "code": "MARKET_NO_OBSERVATIONS",
+      "evidenceIds": []
+    },
+    {
+      "code": "MARKET_QUERY_INCOMPLETE",
+      "evidenceIds": []
+    }
+  ],
+  "nextSteps": [
+    {
+      "text": "在统计机构、行业协会或渠道目录中核查该国家与产品的原始资料。",
+      "reasonCodes": [
+        "MARKET_NO_OBSERVATIONS"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "text": "检查未完成的搜索条件或供应商状态，恢复后显式刷新报告。",
+      "reasonCodes": [
+        "MARKET_QUERY_INCOMPLETE"
+      ],
+      "evidenceIds": []
+    }
+  ],
+  "evidenceRecords": [
+    {
+      "id": "ev_9d517714-3a52-4177-bbc7-f970a8bdd3e1",
+      "sourceUrl": "https://market-channels.invalid/pages/vn/localized",
+      "sourceType": "search_snippet",
+      "title": "Fixture localized source",
+      "excerpt": "",
+      "retrievedAt": "2026-12-05T08:44:44.881Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": "serpapi",
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_6ab25e96-b62b-4d78-b2b7-7c876e7572ad",
+      "sourceUrl": "https://market-channels.invalid/pages/vn/localized",
+      "sourceType": "public_page",
+      "title": "Fixture localized source",
+      "excerpt": "Publisher: Fixture Localized Source",
+      "retrievedAt": "2026-12-05T08:44:44.890Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_15400199-e56b-45d0-b940-e1ec1e63bf99",
+      "sourceUrl": "https://market-channels.invalid/pages/vn/localized",
+      "sourceType": "public_page",
+      "title": "Fixture localized source",
+      "excerpt": "Tại Việt Nam, các nhà phân phối cung cấp chậu rửa chén inox qua các đại lý địa phương.",
+      "retrievedAt": "2026-12-05T08:44:44.890Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    },
+    {
+      "id": "ev_1e489a18-f8e9-4b74-b9e8-003f779181db",
+      "sourceUrl": "https://market-channels.invalid/pages/vn/localized",
+      "sourceType": "public_page",
+      "title": "Fixture localized source",
+      "excerpt": "Chậu rửa bát inox lắp âm",
+      "retrievedAt": "2026-12-05T08:44:44.890Z",
+      "publishedAt": null,
+      "eventAt": null,
+      "origin": "fixture",
+      "provider": null,
+      "sourceRecordId": null
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "id": "doc_1",
+      "url": "https://market-channels.invalid/pages/vn/localized",
+      "finalUrl": "https://market-channels.invalid/pages/vn/localized",
+      "status": "succeeded",
+      "reason": null,
+      "retrievedAt": "2026-12-05T08:44:44.890Z",
+      "httpStatus": 200,
+      "evidenceIds": [
+        "ev_6ab25e96-b62b-4d78-b2b7-7c876e7572ad",
+        "ev_15400199-e56b-45d0-b940-e1ec1e63bf99"
+      ],
+      "publisher": "Fixture Localized Source",
+      "originalSource": "Fixture Localized Source",
+      "originalSourceUrl": null,
+      "attributionEvidenceIds": [
+        "ev_6ab25e96-b62b-4d78-b2b7-7c876e7572ad"
+      ],
+      "evidenceContext": [
+        {
+          "evidenceId": "ev_6ab25e96-b62b-4d78-b2b7-7c876e7572ad",
+          "block": 0,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        },
+        {
+          "evidenceId": "ev_15400199-e56b-45d0-b940-e1ec1e63bf99",
+          "block": 1,
+          "sentence": 0,
+          "scope": [],
+          "links": [],
+          "atEndOfBlock": true
+        }
+      ],
+      "isReproduction": false,
+      "bodyHash": "0ea55a0d699ca727cbd4c56884f549cbac43df8b626e2acc0dedf4fdd0b57262",
+      "truncated": false,
+      "catalogEntries": [
+        {
+          "evidenceId": "ev_1e489a18-f8e9-4b74-b9e8-003f779181db",
+          "context": "heading",
+          "productUrl": "https://market-channels.invalid/never-fetch-product",
+          "marketApplicability": "unknown"
+        }
+      ]
+    }
+  ],
+  "queryPlan": [
+    {
+      "stage": "statistics",
+      "language": "en",
+      "query": "stainless steel kitchen sinks Vietnam imports public statistics",
+      "id": "market:1",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "id": "market:2",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "en",
+      "query": "stainless steel kitchen sink Vietnam wholesale distribution",
+      "id": "market:3",
+      "phase": "market",
+      "purpose": "channels"
+    },
+    {
+      "stage": "statistics",
+      "language": "vi",
+      "query": "stainless steel kitchen sinks VN trade statistics",
+      "id": "market:4",
+      "phase": "market",
+      "purpose": "statistics"
+    },
+    {
+      "stage": "industry",
+      "language": "vi",
+      "query": "stainless steel kitchen sinks VN trade association",
+      "id": "market:5",
+      "phase": "market",
+      "purpose": "industry"
+    },
+    {
+      "stage": "channels",
+      "language": "vi",
+      "query": "stainless steel kitchen sinks VN retail market survey",
+      "id": "market:6",
+      "phase": "market",
+      "purpose": "channels"
+    }
+  ],
+  "queryExecutions": [
+    {
+      "queryId": "market:2",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "succeeded",
+      "resultCount": 1,
+      "reason": null,
+      "errorCode": null,
+      "httpStatus": 200,
+      "startedAt": "2026-12-05T08:44:44.868Z",
+      "completedAt": "2026-12-05T08:44:44.881Z",
+      "durationMs": 13,
+      "transportStarted": true
+    },
+    {
+      "queryId": "market:5",
+      "phase": "market",
+      "stage": "industry",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:1",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:3",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:4",
+      "phase": "market",
+      "stage": "statistics",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    },
+    {
+      "queryId": "market:6",
+      "phase": "market",
+      "stage": "channels",
+      "provider": "serpapi",
+      "attempt": 1,
+      "status": "skipped",
+      "resultCount": null,
+      "reason": "search_budget_exhausted",
+      "errorCode": null,
+      "httpStatus": null,
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null
+    }
+  ],
+  "searchObservations": [
+    {
+      "sourceType": "search_engine",
+      "sourceUrl": "https://market-channels.invalid/pages/vn/localized",
+      "provider": "serpapi",
+      "query": "stainless steel kitchen sink Vietnam industry report",
+      "queryId": "market:2",
+      "language": "en",
+      "stage": "industry",
+      "discoveredAt": "2026-12-05T08:44:44.868Z",
+      "retrievedAt": "2026-12-05T08:44:44.881Z",
+      "sourceRecordId": null,
+      "documentId": "doc_1",
+      "title": "Fixture localized source",
+      "snippet": "",
+      "evidenceId": "ev_9d517714-3a52-4177-bbc7-f970a8bdd3e1"
+    }
+  ],
+  "pageExecutions": [
+    {
+      "host": "market-channels.invalid",
+      "url": "https://market-channels.invalid/pages/vn/localized",
+      "attempt": 1,
+      "startedAt": "2026-12-05T08:44:44.885Z",
+      "transportStarted": true,
+      "status": "succeeded",
+      "httpStatus": 200,
+      "reason": null,
+      "completedAt": "2026-12-05T08:44:44.890Z",
+      "durationMs": 5
+    }
+  ],
+  "modelExecutions": [],
+  "coverage": {
+    "targetCountry": "VN",
+    "targetProduct": "stainless steel kitchen sinks",
+    "horizon": "Future 90 days",
+    "applicability": {
+      "country": [],
+      "product": [],
+      "time": "source_periods_only",
+      "sourcePeriods": [],
+      "forecastObserved": false
+    },
+    "usableObservations": 0,
+    "independentSourceGroups": [],
+    "independentBodySources": 0,
+    "plannedDocuments": 1,
+    "unselectedDocuments": 0,
+    "materialGaps": [
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:5",
+        "provider": "serpapi",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:1",
+        "provider": "serpapi",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:3",
+        "provider": "serpapi",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:4",
+        "provider": "serpapi",
+        "reason": "search_budget_exhausted"
+      },
+      {
+        "code": "MARKET_QUERY_INCOMPLETE",
+        "queryId": "market:6",
+        "provider": "serpapi",
+        "reason": "search_budget_exhausted"
+      }
+    ]
+  },
+  "budgetUsage": {
+    "search": 1,
+    "page": 1,
+    "modelRequests": 0,
+    "activeDurationMs": 40,
+    "startedAt": "2026-12-05T08:44:44.867Z",
+    "deadlineAt": "2026-12-05T08:47:44.867Z",
+    "limits": {
+      "maxSearchCalls": 1,
+      "maxPageRequests": 12,
+      "activeTimeoutMs": 180000,
+      "pageConcurrency": 3,
+      "perHostConcurrency": 1,
+      "maxModelRequests": 0
+    },
+    "cost": null,
+    "reasons": [
+      "search_budget_exhausted"
+    ],
+    "wallDurationMs": 40
+  },
+  "id": "e83c84fb-d8f4-426f-a321-b29da6852fd9",
+  "version": 1
+}
