@@ -305,6 +305,21 @@
         </div>
       </section>
     </div>
+    <div id="zhihu-gate-modal" class="modal-backdrop zhihu-gate-backdrop hidden" aria-hidden="true">
+      <section class="zhihu-gate-card" role="dialog" aria-modal="true" aria-labelledby="zhihu-gate-title">
+        <div class="zhihu-gate-logos" aria-hidden="true">
+          <img class="zhihu-gate-recon-icon" src="/favicon.svg" alt="" width="44" height="44" />
+          <span class="zhihu-gate-link">×</span>
+          <span class="zhihu-badge large">知</span>
+        </div>
+        <div class="section-kicker">ZHIHU OAUTH ACCESS</div>
+        <h2 id="zhihu-gate-title">使用知乎账号登录 Recon AI</h2>
+        <p class="zhihu-gate-desc">登录后即可使用市场调研、潜客挖掘、企业深度背调与开发信策略生成功能。</p>
+        <p id="zhihu-gate-error" class="zhihu-gate-error hidden" role="alert"></p>
+        <a id="zhihu-gate-login" class="zhihu-oauth-btn zhihu-gate-cta" href="/api/oauth/start">使用知乎账号登录</a>
+        <p class="zhihu-gate-footnote">通过知乎开放平台安全授权 · 仅用于本次工作台会话识别</p>
+      </section>
+    </div>
     <div id="toast" class="toast" role="status"></div>
     <template id="outreach-template">
       <section id="outreach-panel" class="outreach-panel" aria-labelledby="outreach-title" tabindex="-1" hidden>

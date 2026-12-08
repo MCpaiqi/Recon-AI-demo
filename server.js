@@ -29,7 +29,7 @@ import { marketBudgetFromEnv, researchMarket } from './src/market-research/servi
 import { createHackathonDemo } from './src/demo/hackathon-demo.js';
 import { handleOutreachRoute } from './src/http/outreach-routes.js';
 import { createZhihuOAuth } from './src/auth/zhihu-oauth.js';
-import { handleZhihuOAuthRoute } from './src/http/zhihu-oauth-routes.js';
+import { enforceZhihuOAuthGate, handleZhihuOAuthRoute } from './src/http/zhihu-oauth-routes.js';
 
 // The demo selects a fresh fixture-only workspace before dotenv or production config can load.
 const demo = process.argv.includes('--demo') ? await createHackathonDemo({ port: process.env.PORT }) : null;
@@ -45,11 +45,13 @@ const openAIBaseUrl = (settings.OPENAI_BASE_URL || settings.OPENAI_API_BASE || '
 const openAIModel = settings.OPENAI_MODEL || 'gpt-5.5';
 const reasoningEffort = settings.OPENAI_REASONING_EFFORT || 'xhigh';
 const allowTunFakeIp = /^(1|true|yes|on)$/i.test(settings.LEAD_DISCOVERY_ALLOW_TUN_FAKE_IP || '');
+const zhihuLoginRequired = /^(1|true|yes|on)$/i.test(settings.ZHIHU_OAUTH_REQUIRED || '');
 const zhihuOAuth = demo ? null : createZhihuOAuth({
   appId: settings.ZHIHU_OAUTH_APP_ID,
   appKey: settings.ZHIHU_OAUTH_APP_KEY,
   redirectUri: settings.ZHIHU_OAUTH_REDIRECT_URI,
   accessSecret: settings.ZHIHU_ACCESS_SECRET,
+  loginRequired: zhihuLoginRequired,
   cookieSecure: /^(1|true|yes|on)$/i.test(settings.COOKIE_SECURE || '')
 });
 const openAIProvider = new OpenAIJsonProvider({
@@ -620,6 +622,8 @@ async function handleRequest(req, res) {
       return json(res, error.statusCode || 400, { ok: false, error: error.message });
     }
   }
+  if (Number(req.headers['content-length'] || 0) > maxBodyBytes) return json(res, 413, { ok: false, error: 'Request body too large' }, {}, req);
+  if (enforceZhihuOAuthGate(req, res, { oauth: zhihuOAuth, sendJson: json })) return;
   const tradeHandled = await handleMarketTradeRoute(req, res, {
     reportRepository: marketResearch.reportRepository, access: marketTradeAccess,
     loadInternal: loadInternalTradeProjection, sendJson: json

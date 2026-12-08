@@ -992,6 +992,9 @@ async function requestJSON(url, method = 'GET', payload) {
   });
   const data = await response.json().catch(() => null);
   if (!response.ok || data?.ok === false) {
+    if (response.status === 401 && data?.code === 'ZHIHU_LOGIN_REQUIRED') {
+      showZhihuGate(data?.error || '请先使用知乎账号登录后再使用本功能。');
+    }
     throw Object.assign(new Error(data?.error || '请求失败'), {
       status: response.status, code: data?.code, details: data?.details, retryAfter: response.headers.get('Retry-After')
     });
@@ -1071,12 +1074,36 @@ function renderProfile(user) {
   renderReviewFeedback(discovery.snapshot());
 }
 
+function showZhihuGate(errorMessage = '') {
+  const gate = $('#zhihu-gate-modal');
+  if (!gate) return;
+  const errEl = $('#zhihu-gate-error');
+  if (errEl) {
+    errEl.textContent = errorMessage || '';
+    errEl.classList.toggle('hidden', !errorMessage);
+  }
+  gate.classList.remove('hidden');
+  gate.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function hideZhihuGate() {
+  const gate = $('#zhihu-gate-modal');
+  if (!gate) return;
+  gate.classList.add('hidden');
+  gate.setAttribute('aria-hidden', 'true');
+  if ($('#profile-modal').classList.contains('hidden') && $('#prospect-drawer-backdrop').classList.contains('hidden')) {
+    document.body.style.overflow = '';
+  }
+}
+
 function renderZhihuOAuth(oauth) {
   state.zhihuOAuth = oauth;
   const section = $('#zhihu-oauth-section');
   if (!section) return;
   if (!oauth) {
     section.classList.add('hidden');
+    hideZhihuGate();
     return;
   }
   section.classList.remove('hidden');
@@ -1093,6 +1120,7 @@ function renderZhihuOAuth(oauth) {
     loginBtn.classList.add('hidden');
     logoutBtn.classList.remove('hidden');
     testBtn.classList.toggle('hidden', !oauth.accessSecretConfigured);
+    hideZhihuGate();
   } else {
     if (oauth.error?.message) {
       statusText.textContent = `授权未完成：${oauth.error.message}`;
@@ -1108,6 +1136,11 @@ function renderZhihuOAuth(oauth) {
     testBtn.classList.add('hidden');
     resultsEl.classList.add('hidden');
     resultsEl.textContent = '';
+    if (oauth.loginRequired) {
+      showZhihuGate(oauth.error?.message || '');
+    } else {
+      hideZhihuGate();
+    }
   }
   renderProfile(state.user);
 }
@@ -1125,7 +1158,7 @@ async function loadZhihuOAuth() {
       if (oauthFlag === 'success' && result.authorized) {
         showToast(result.profile?.name ? `知乎账号「${result.profile.name}」授权成功` : '知乎账号授权成功');
       } else if (oauthFlag === 'error') {
-        openProfileModal();
+        if (!result.loginRequired) openProfileModal();
         showToast(result.error?.message || '知乎授权未完成');
       }
     }
@@ -1609,6 +1642,7 @@ function bindEvents() {
   });
   $('#zhihu-oauth-logout')?.addEventListener('click', async () => {
     try { await postJSON('/api/oauth/logout', {}); } catch { /* Ignore if already expired. */ }
+    closeProfileModal();
     await loadZhihuOAuth();
     showToast('已退出知乎授权');
   });

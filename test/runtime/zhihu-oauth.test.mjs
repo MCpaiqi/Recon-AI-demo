@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import { once } from 'node:events';
 import { createZhihuOAuth } from '../../src/auth/zhihu-oauth.js';
-import { handleZhihuOAuthRoute } from '../../src/http/zhihu-oauth-routes.js';
+import { enforceZhihuOAuthGate, handleZhihuOAuthRoute } from '../../src/http/zhihu-oauth-routes.js';
 
 function sendJson(res, status, payload, headers = {}) {
   res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', ...headers });
@@ -13,7 +13,13 @@ function sendJson(res, status, payload, headers = {}) {
 async function withOAuthServer(oauth, fn) {
   const server = http.createServer((req, res) => {
     Promise.resolve(handleZhihuOAuthRoute(req, res, { oauth, sendJson })).then((handled) => {
-      if (!handled) sendJson(res, 404, { ok: false, error: 'not found' });
+      if (handled) return;
+      if (enforceZhihuOAuthGate(req, res, { oauth, sendJson })) return;
+      if (req.url === '/api/health') return sendJson(res, 200, { ok: true });
+      if (req.url === '/api/lead-discovery' || req.url === '/api/market-research' || req.url === '/api/keyword-plan') {
+        return sendJson(res, 200, { ok: true, allowed: true });
+      }
+      sendJson(res, 404, { ok: false, error: 'not found' });
     });
   });
   server.listen(0, '127.0.0.1');
@@ -130,5 +136,58 @@ test('Zhihu OAuth callback without returned state marks stateVerified=false and 
     const status = await (await fetch(`${baseUrl}/api/oauth/status`, { headers: { cookie } })).json();
     assert.equal(status.authorized, true);
     assert.equal(status.stateVerified, false);
+  });
+});
+
+test('enforceZhihuOAuthGate blocks feature APIs until Zhihu OAuth login succeeds', async () => {
+  const oauth = createZhihuOAuth({
+    appId: '1488',
+    appKey: 'synthetic-key',
+    redirectUri: 'https://reconai.example.com/auth/callback',
+    loginRequired: true,
+    async fetchImpl() {
+      return new Response(JSON.stringify({ access_token: 'tok-gated', expires_in: 3600 }), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+  });
+
+  await withOAuthServer(oauth, async (baseUrl) => {
+    // Public health and OAuth status remain accessible without login.
+    assert.equal((await fetch(`${baseUrl}/api/health`)).status, 200);
+    const statusBefore = await (await fetch(`${baseUrl}/api/oauth/status`)).json();
+    assert.equal(statusBefore.loginRequired, true);
+    assert.equal(statusBefore.authorized, false);
+
+    // Feature endpoints are blocked with 401 ZHIHU_LOGIN_REQUIRED before login.
+    for (const endpoint of ['/api/lead-discovery', '/api/market-research', '/api/keyword-plan']) {
+      const blocked = await fetch(`${baseUrl}${endpoint}`, { method: 'POST' });
+      assert.equal(blocked.status, 401);
+      const body = await blocked.json();
+      assert.equal(body.code, 'ZHIHU_LOGIN_REQUIRED');
+      assert.equal(body.loginUrl, '/api/oauth/start');
+    }
+
+    // Complete Zhihu OAuth login.
+    const startRes = await fetch(`${baseUrl}/api/oauth/start`, { redirect: 'manual' });
+    const cookie = startRes.headers.get('set-cookie')?.split(';')[0];
+    const state = new URL(startRes.headers.get('location')).searchParams.get('state');
+    const cbRes = await fetch(`${baseUrl}/auth/callback?authorization_code=ok-code&state=${encodeURIComponent(state)}`, {
+      headers: { cookie },
+      redirect: 'manual'
+    });
+    assert.equal(cbRes.headers.get('location'), '/?oauth=success');
+
+    // Feature endpoints are now allowed with the authenticated Zhihu OAuth session cookie.
+    const allowed = await fetch(`${baseUrl}/api/lead-discovery`, { method: 'POST', headers: { cookie } });
+    assert.equal(allowed.status, 200);
+    assert.equal((await allowed.json()).allowed, true);
+
+    // Logout re-enforces the gate.
+    await fetch(`${baseUrl}/api/oauth/logout`, { method: 'POST', headers: { cookie } });
+    const blockedAgain = await fetch(`${baseUrl}/api/lead-discovery`, { method: 'POST', headers: { cookie } });
+    assert.equal(blockedAgain.status, 401);
+    assert.equal((await blockedAgain.json()).code, 'ZHIHU_LOGIN_REQUIRED');
   });
 });

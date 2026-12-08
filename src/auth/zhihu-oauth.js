@@ -70,6 +70,7 @@ export function createZhihuOAuth({
   appKey = '',
   redirectUri = '',
   accessSecret = '',
+  loginRequired = false,
   cookieSecure = false,
   authorizeUrl = 'https://openapi.zhihu.com/authorize',
   tokenUrl = 'https://openapi.zhihu.com/access_token',
@@ -82,7 +83,8 @@ export function createZhihuOAuth({
     appId: String(appId || '').trim(),
     appKey: String(appKey || '').trim(),
     redirectUri: String(redirectUri || '').trim(),
-    accessSecret: String(accessSecret || '').trim()
+    accessSecret: String(accessSecret || '').trim(),
+    loginRequired: Boolean(loginRequired)
   };
   const sessions = new Map();
 
@@ -130,13 +132,26 @@ export function createZhihuOAuth({
 
   function summary() {
     const callbackConfigured = isPublicHttpsCallback(config.redirectUri);
+    const configured = Boolean(config.appId && config.appKey && callbackConfigured);
     return {
-      configured: Boolean(config.appId && config.appKey && callbackConfigured),
+      configured,
       callbackConfigured,
       accessSecretConfigured: Boolean(config.accessSecret),
+      loginRequired: Boolean(config.loginRequired && configured),
       appId: config.appId || null,
       redirectUri: callbackConfigured ? config.redirectUri : null
     };
+  }
+
+  function isAuthorized(req) {
+    cleanupExpired();
+    const cookies = parseCookieHeader(req.headers?.cookie);
+    const existingId = cookies[SESSION_COOKIE];
+    if (!existingId) return false;
+    const current = sessions.get(existingId);
+    if (!current) return false;
+    checkTokenExpiry(current);
+    return Boolean(current.token);
   }
 
   async function status(req) {
@@ -328,5 +343,5 @@ export function createZhihuOAuth({
     return setCookie || error?.setCookie || null;
   }
 
-  return { summary, status, start, callback, runAll, logout, recordError };
+  return { summary, isAuthorized, status, start, callback, runAll, logout, recordError };
 }

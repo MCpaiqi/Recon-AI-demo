@@ -1,3 +1,37 @@
+const PROTECTED_API_PREFIXES = [
+  '/api/market-research',
+  '/api/lead-discovery',
+  '/api/company-research',
+  '/api/outreach',
+  '/api/keyword-plan',
+  '/api/prospect-details',
+  '/api/research'
+];
+
+function isProtectedFeaturePath(pathname, method) {
+  if (method === 'GET' && pathname === '/api/lead-discovery/countries') return false;
+  return PROTECTED_API_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
+}
+
+export function enforceZhihuOAuthGate(req, res, { oauth, sendJson }) {
+  if (!oauth?.summary?.().loginRequired) return false;
+  let pathname;
+  try {
+    pathname = new URL(req.url, 'http://localhost').pathname;
+  } catch {
+    return false;
+  }
+  if (!isProtectedFeaturePath(pathname, req.method)) return false;
+  if (oauth.isAuthorized(req)) return false;
+  sendJson(res, 401, {
+    ok: false,
+    code: 'ZHIHU_LOGIN_REQUIRED',
+    error: '请先使用知乎账号登录后再使用本功能。',
+    loginUrl: '/api/oauth/start'
+  }, { 'Cache-Control': 'no-store' }, req);
+  return true;
+}
+
 function redirect(res, location, setCookie) {
   const headers = {
     Location: location,
