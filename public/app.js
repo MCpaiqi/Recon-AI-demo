@@ -992,7 +992,7 @@ async function requestJSON(url, method = 'GET', payload) {
   });
   const data = await response.json().catch(() => null);
   if (!response.ok || data?.ok === false) {
-    if (response.status === 401 && data?.code === 'ZHIHU_LOGIN_REQUIRED') {
+    if (response.status === 401 && data?.code === 'ZHIHU_LOGIN_REQUIRED' && method !== 'GET') {
       showZhihuGate(data?.error || '请先使用知乎账号登录后再使用本功能。');
     }
     throw Object.assign(new Error(data?.error || '请求失败'), {
@@ -1136,11 +1136,7 @@ function renderZhihuOAuth(oauth) {
     testBtn.classList.add('hidden');
     resultsEl.classList.add('hidden');
     resultsEl.textContent = '';
-    if (oauth.loginRequired) {
-      showZhihuGate(oauth.error?.message || '');
-    } else {
-      hideZhihuGate();
-    }
+    hideZhihuGate();
   }
   renderProfile(state.user);
 }
@@ -1158,7 +1154,8 @@ async function loadZhihuOAuth() {
       if (oauthFlag === 'success' && result.authorized) {
         showToast(result.profile?.name ? `知乎账号「${result.profile.name}」授权成功` : '知乎账号授权成功');
       } else if (oauthFlag === 'error') {
-        if (!result.loginRequired) openProfileModal();
+        if (result.loginRequired) showZhihuGate(result.error?.message || '知乎授权未完成');
+        else openProfileModal();
         showToast(result.error?.message || '知乎授权未完成');
       }
     }
@@ -1601,13 +1598,17 @@ function bindEvents() {
   $('#top-profile').addEventListener('click', openProfileModal);
   $('#close-profile-modal').addEventListener('click', closeProfileModal);
   $('#profile-modal').addEventListener('click', (event) => { if (event.target === event.currentTarget) closeProfileModal(); });
+  $('#close-zhihu-gate')?.addEventListener('click', hideZhihuGate);
+  $('#zhihu-gate-modal')?.addEventListener('click', (event) => { if (event.target === event.currentTarget) hideZhihuGate(); });
   document.addEventListener('keydown', (event) => {
+    const gateOpen = $('#zhihu-gate-modal') && !$('#zhihu-gate-modal').classList.contains('hidden');
     const profileOpen = !$('#profile-modal').classList.contains('hidden');
     const drawer = $('#prospect-drawer-backdrop');
     const drawerOpen = !drawer.classList.contains('hidden');
-    if (event.key === 'Tab' && drawerOpen && !profileOpen) containDrawerTab(event, drawer);
+    if (event.key === 'Tab' && drawerOpen && !profileOpen && !gateOpen) containDrawerTab(event, drawer);
     if (event.key === 'Escape') {
-      if (profileOpen) closeProfileModal();
+      if (gateOpen) hideZhihuGate();
+      else if (profileOpen) closeProfileModal();
       else if (drawerOpen) closeProspectDetails();
     }
   });

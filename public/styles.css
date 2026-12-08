@@ -2827,6 +2827,7 @@ h1, h2, h3, h4, h5, p { margin: 0; }
   backdrop-filter: blur(8px);
 }
 .zhihu-gate-card {
+  position: relative;
   width: min(440px, calc(100vw - 32px));
   padding: 32px 28px 26px;
   border-radius: var(--radius-xl);
